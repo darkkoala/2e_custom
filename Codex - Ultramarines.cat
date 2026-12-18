@@ -2420,7 +2420,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
             <constraint id="cac3-cd8c-44f2-c190" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Gravis Armour" id="9f90-19db-4f9a-d236" collective="false" hidden="false" import="true" targetId="9f98-ce8f-896d-2fc5" type="selectionEntry">
+            <entryLink name="Power Armour" id="9f90-19db-4f9a-d236" collective="false" hidden="false" import="true" targetId="ccac-ef01-d557-349f" type="selectionEntry">
               <constraints>
                 <constraint id="d608-83ce-3632-6943" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
@@ -5023,7 +5023,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
             <constraint id="f2c1-edbd-c5ed-d3e9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Gravis Armour" id="47b8-5e55-120e-22fe" collective="false" hidden="false" import="true" targetId="9f98-ce8f-896d-2fc5" type="selectionEntry">
+            <entryLink name="Power Armour" id="47b8-5e55-120e-22fe" collective="false" hidden="false" import="true" targetId="223b-6b82-1907-d976" type="selectionEntry">
               <constraints>
                 <constraint id="ae8c-3c07-699a-a1ba" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
