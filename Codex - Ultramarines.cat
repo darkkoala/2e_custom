@@ -5123,6 +5123,74 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         </profile>
       </profiles>
     </selectionEntry>
+    <selectionEntry name="Eradicator Squad" id="7685-5d7b-134e-6a5f" collective="false" hidden="false" import="true" page="67" publicationId="4590-6ba9-5482-a1fa" type="unit">
+      <categoryLinks>
+        <categoryLink name="Squads" id="2889-39be-fec7-9fc0" hidden="false" primary="true" targetId="3017-162b-c153-6519"/>
+        <categoryLink name="Ultramarines" id="8ed2-354c-e153-6d51" hidden="false" primary="false" targetId="6186-0c50-3540-dc37"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Space Marine Gravis Sergeant" id="1204-46dc-c8d5-83a0" hidden="false" import="true" targetId="3f0f-4d66-ffa8-64b0" type="selectionEntry">
+          <constraints>
+            <constraint id="fa0d-ff7d-d5e8-ee22" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="5519-40bf-a2fe-bca1" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <modifiers>
+        <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
+          <conditions>
+            <condition childId="bb80-dc7e-117d-28d5" field="forces" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <selectionEntries>
+        <selectionEntry name="Eradicator Marines" id="bae3-d440-339d-6ad3" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="35e9-9784-6de8-d57b" field="selections" scope="parent" shared="true" type="min" value="3"/>
+            <constraint id="8455-97ef-3a48-2b4a" field="selections" scope="parent" shared="true" type="max" value="6"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="50"/>
+          </costs>
+          <entryLinks>
+            <entryLink name="Gravis Armour" id="97da-a961-5443-4a8e" hidden="false" import="true" targetId="9f98-ce8f-896d-2fc5" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Armour" id="c27f-73d0-0d97-c978" hidden="false">
+          <constraints>
+            <constraint id="e470-1f56-5da7-888d" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="f834-fdc8-2e63-e03d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Gravis Armour" id="a8dc-9f88-b66c-da00" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="1de7-9570-3641-e287" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Heavy Bolter" id="0128-d120-5fd9-e4b6" hidden="false" targetId="7f12-4059-81d0-0358" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Weapon Upgrades" id="284c-015c-814f-8de1" hidden="false">
+          <selectionEntries>
+            <selectionEntry name="Multi-Melta" id="35c9-341f-524d-7ff6" hidden="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="points" value="50"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Multi-Melta" id="b4e6-f2bb-4cdd-3438" hidden="false" targetId="3be0-5423-a818-9fc0" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Heavy Weapons" id="b82f-8f32-5c16-a84b" collective="false" hidden="false" import="true" page="61" publicationId="4590-6ba9-5482-a1fa">
