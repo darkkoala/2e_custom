@@ -4298,12 +4298,8 @@ in combination with other kinds of ammo. Discarded after use.</characteristic>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Gravis Armour" id="9d03-d245-8290-b2fc" collective="false" hidden="false" import="true" page="67" publicationId="06e5-8e36-e8c8-aec3" type="upgrade">
-      <constraints>
-        <constraint id="b323-0797-1f7b-2dfb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
-        <constraint id="2fd1-4aea-71c0-007c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="20"/>
+        <cost name="pts" typeId="points" value="0"/>
       </costs>
       <infoLinks>
         <infoLink name="Gravis Armour" id="10ba-c534-8591-479f" hidden="false" targetId="4270-f2c9-b436-09ab" type="profile"/>
@@ -4430,7 +4426,6 @@ in combination with other kinds of ammo. Discarded after use.</characteristic>
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink name="Gravis Armour" id="38e6-2002-1be3-07a9" hidden="false" import="true" targetId="9d03-d245-8290-b2fc" type="selectionEntry"/>
       </entryLinks>
     </selectionEntryGroup>
     <selectionEntryGroup name="Wargear Cards (Generic)" id="b5be-2d0f-67e2-6260" collective="false" hidden="false" import="true" publicationId="06e5-8e36-e8c8-aec3">
