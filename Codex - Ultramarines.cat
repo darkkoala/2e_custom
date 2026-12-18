@@ -5479,7 +5479,7 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
             <constraint id="d9dd-e989-e009-386b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Power Armour" id="afd6-32f1-8ce1-70de" collective="false" hidden="false" import="true" targetId="ccac-ef01-d557-349f" type="selectionEntry">
+            <entryLink name="Power Armour" id="afd6-32f1-8ce1-70de" collective="false" hidden="false" import="true" sortIndex="1" targetId="ccac-ef01-d557-349f" type="selectionEntry">
               <constraints>
                 <constraint id="a790-de12-6ec3-1a3f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
@@ -5492,6 +5492,15 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
               <constraints>
                 <constraint id="8d65-6fd0-ab60-f603" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
+            </entryLink>
+            <entryLink name="Gravis Armour" id="a311-00b5-5330-b2f6" collective="false" hidden="false" import="true" sortIndex="-1" targetId="9d03-d245-8290-b2fc" type="selectionEntry">
+              <constraints>
+                <constraint id="9b56-cba7-1692-8f97" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Frag Grenade" id="ca75-8a78-ae2e-208e" hidden="false" targetId="122b-b17a-4e87-5994" type="profile"/>
+                <infoLink name="Bolt Pistol" id="8645-6736-3608-c830" hidden="false" targetId="3741-3592-b694-79b4" type="profile"/>
+              </infoLinks>
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
