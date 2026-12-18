@@ -5074,6 +5074,8 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
               </costs>
               <infoLinks>
                 <infoLink name="Grenade Launcher w Frag &amp; Krak" id="1fab-808d-a02a-0fec" hidden="false" targetId="9a98-4cda-a041-05fe" type="profile"/>
+                <infoLink name="Frag Grenade" id="5e56-427a-56c0-dc48" hidden="false" targetId="122b-b17a-4e87-5994" type="profile"/>
+                <infoLink name="Krak Grenade" id="5d82-75e9-fd6f-e5e3" hidden="false" targetId="92bb-c543-83b0-5755" type="profile"/>
               </infoLinks>
             </selectionEntry>
             <selectionEntry name="Heavy Flamer" id="0eaa-216b-7e3f-145d" hidden="false" import="true" type="upgrade">
@@ -5083,9 +5085,6 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
               <infoLinks>
                 <infoLink name="Replace Storm Bolter with Heavy Flamer" id="b847-a76f-b457-374c" hidden="false" targetId="68dd-58bd-b336-8e88" type="profile"/>
               </infoLinks>
-              <modifiers>
-                <modifier field="hidden" type="set" value="true"/>
-              </modifiers>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
