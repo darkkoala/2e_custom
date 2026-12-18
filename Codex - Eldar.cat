@@ -535,12 +535,12 @@
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="14">
           <conditions>
-            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="51f3-b6ff-edc3-f516" childName="Mount on Jetbikes" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="51f3-b6ff-edc3-f516" childName="Mount on Jetbikes" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
