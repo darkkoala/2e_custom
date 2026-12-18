@@ -4053,27 +4053,6 @@ in combination with other kinds of ammo. Discarded after use.</characteristic>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Virus Grenade" id="0108-499f-c0b5-f17c" collective="false" hidden="false" import="true" type="upgrade">
-      <costs>
-        <cost name="pts" typeId="points" value="0"/>
-      </costs>
-      <profiles>
-        <profile name="Virus Grenade" id="e5f6-aeb3-0fa2-a902" hidden="false" typeId="4fd7-adb4-cddd-0136" typeName="Weapon - Missile / Grenade">
-          <characteristics>
-            <characteristic name="Strength" typeId="51dd-04c1-d98c-138d">-</characteristic>
-            <characteristic name="Damage" typeId="1028-07d4-bd9d-15d3">-</characteristic>
-            <characteristic name="Save Modifier" typeId="572d-e3e8-a08a-5603">-</characteristic>
-            <characteristic name="Blast Area" typeId="c090-9b36-533a-a5a0">2&quot; Radius</characteristic>
-            <characteristic name="Special" typeId="0193-4cf7-077c-97ba">Virus Grenade, 1 use only</characteristic>
-          </characteristics>
-        </profile>
-      </profiles>
-      <rules>
-        <rule name="Virus Grenade" id="f296-75f8-5bfd-3c3b" hidden="false">
-          <description>Models affected by the template must roll to see whether the gas affects them.Space Marines, Eldar Aspect Warriors, Dreadnoughts, Terminators, and enclosed vehicles are immune to its effects. Other models must roll a 1 or 2 on D6 to avoid the affects. Affected models are effectively slain — but are left on the battlefield. Lie affected models on their sides, and roll a D6 — this is the contact range for the virus in inches. Any normally vulnerable model within the contact range of a victim of the Virus is slain on a D6 roll of 4+. Each time a model is slain by the effects of the virus, lay it on its side and roll for the contact range again. It is possible that a single model may have to test to see if it is slain several times because it lies within the contact range of more than one victim. Once there are no more victims within the contact range of all slain models, the virus has no further effects.</description>
-        </rule>
-      </rules>
-    </selectionEntry>
     <selectionEntry name="Toxin Grenade" id="c1c1-24d3-9d15-a132" collective="false" hidden="false" import="true" type="upgrade">
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -4691,15 +4670,6 @@ in combination with other kinds of ammo. Discarded after use.</characteristic>
           </constraints>
           <costs>
             <cost name="pts" typeId="points" value="30"/>
-          </costs>
-        </entryLink>
-        <entryLink name="Virus Grenade" id="feff-1e79-768d-ea23" collective="false" hidden="false" import="true" targetId="0108-499f-c0b5-f17c" type="selectionEntry">
-          <constraints>
-            <constraint id="c32e-cabd-ac8c-c057" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="2"/>
-            <constraint id="0f93-fb60-ebaf-73f2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="50"/>
           </costs>
         </entryLink>
         <entryLink name="Toxin Grenade" id="9339-9809-5c9d-f8e3" collective="false" hidden="false" import="true" targetId="c1c1-24d3-9d15-a132" type="selectionEntry">
