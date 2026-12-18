@@ -4433,9 +4433,6 @@ in combination with other kinds of ammo. Discarded after use.</characteristic>
           <costs>
             <cost name="pts" typeId="points" value="20"/>
           </costs>
-          <modifiers>
-            <modifier field="hidden" type="set" value="true"/>
-          </modifiers>
         </entryLink>
       </entryLinks>
     </selectionEntryGroup>
