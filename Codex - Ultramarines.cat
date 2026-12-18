@@ -5465,7 +5465,7 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
         <infoLink name="Space Marine Lieutenant" id="e426-35a4-f0c6-df62" hidden="false" targetId="2f3d-e266-1dc9-5452" type="rule"/>
         <infoLink name="Space Marine Lieutenant" id="5295-2390-c90f-f6b1" hidden="false" targetId="0b70-5236-2d56-a989" type="profile">
           <modifiers>
-            <modifier field="2e7d-2383-f92f-16f9" type="set" value="6">
+            <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
               <conditions>
                 <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="false" scope="parent" shared="true" type="atLeast" value="1"/>
               </conditions>
