@@ -5081,8 +5081,11 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
                 <cost name="pts" typeId="points" value="14"/>
               </costs>
               <infoLinks>
-                <infoLink name="Heavy Flamer" id="b847-a76f-b457-374c" hidden="false" targetId="68dd-58bd-b336-8e88" type="profile"/>
+                <infoLink name="Replace Storm Bolter with Heavy Flamer" id="b847-a76f-b457-374c" hidden="false" targetId="68dd-58bd-b336-8e88" type="profile"/>
               </infoLinks>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+              </modifiers>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
