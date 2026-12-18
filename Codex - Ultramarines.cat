@@ -958,6 +958,11 @@ Turret</characteristic>
             <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
       </modifiers>
     </profile>
     <profile name="Company Champion" id="0678-8074-7a38-a6a2" hidden="false" page="63" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
@@ -1306,10 +1311,6 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
         </entryLink>
         <entryLink name="Vehicle Wargear Cards" id="838b-388a-bbb6-7fe0" collective="false" hidden="false" import="true" targetId="fcf7-39a4-11f3-7097" type="selectionEntryGroup"/>
       </entryLinks>
-      <infoLinks>
-        <infoLink name="Space Marine Bike Damage Table" id="46a1-9964-8507-f1e8" hidden="false" targetId="94d9-fb22-095a-edae" type="rule"/>
-        <infoLink name="Space Marine Bike" id="e377-819e-b915-b19e" hidden="false" targetId="1c64-2eb5-83c1-06f7" type="profile"/>
-      </infoLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="true">
           <conditionGroups>
