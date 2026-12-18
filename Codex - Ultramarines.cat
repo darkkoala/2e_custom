@@ -785,6 +785,20 @@ Turret</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
     </profile>
+    <profile name="Space Marine Gravis Sergeant" id="7dba-7f3c-d301-9ece" hidden="false" page="67" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
+      <characteristics>
+        <characteristic name="Unit Type" typeId="49de-956f-8797-7436">Space Marines</characteristic>
+        <characteristic name="M" typeId="4934-7872-3dd7-a8b6">4</characteristic>
+        <characteristic name="WS" typeId="dc18-b600-96a9-a4a3">4</characteristic>
+        <characteristic name="BS" typeId="f859-88a3-fdd3-b298">4</characteristic>
+        <characteristic name="S" typeId="5916-04ef-0fd1-6557">4</characteristic>
+        <characteristic name="T" typeId="2e7d-2383-f92f-16f9">5</characteristic>
+        <characteristic name="W" typeId="ce31-f767-c572-72cc">2</characteristic>
+        <characteristic name="I" typeId="a9b1-bae9-25d0-fdbf">4</characteristic>
+        <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
+        <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
+      </characteristics>
+    </profile>
   </sharedProfiles>
   <sharedRules>
     <rule name="Space Marine Captain" id="a062-3411-7dbb-6498" hidden="false" page="63" publicationId="4590-6ba9-5482-a1fa">
@@ -4995,7 +5009,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
             <constraint id="f2c1-edbd-c5ed-d3e9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Power Armour" id="47b8-5e55-120e-22fe" collective="false" hidden="false" import="true" targetId="ccac-ef01-d557-349f" type="selectionEntry">
+            <entryLink name="Gravis Armour" id="47b8-5e55-120e-22fe" collective="false" hidden="false" import="true" targetId="9f98-ce8f-896d-2fc5" type="selectionEntry">
               <constraints>
                 <constraint id="ae8c-3c07-699a-a1ba" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
@@ -5097,7 +5111,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         <cost name="pts" typeId="points" value="0"/>
       </costs>
       <infoLinks>
-        <infoLink name="Space Marine Sergeant" id="04ab-1037-32fb-c5c1" hidden="false" targetId="f22f-ed2a-07c7-3ee1" type="profile"/>
+        <infoLink name="Space Marine Gravis Sergeant" id="04ab-1037-32fb-c5c1" hidden="false" targetId="7dba-7f3c-d301-9ece" type="profile"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Gravis Armour" id="9f98-ce8f-896d-2fc5" collective="false" hidden="false" import="true" publicationId="4590-6ba9-5482-a1fa" type="upgrade">
@@ -5202,12 +5216,6 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         <cost name="pts" typeId="points" value="0"/>
       </costs>
       <entryLinks>
-        <entryLink name="Space Marine Gravis Sergeant" id="0c81-69ba-e787-af96" hidden="false" import="true" targetId="3f0f-4d66-ffa8-64b0" type="selectionEntry">
-          <constraints>
-            <constraint id="a1f7-43ea-fdcd-9930" field="selections" scope="parent" shared="true" type="min" value="1"/>
-            <constraint id="d9d5-f521-f91c-a1ff" field="selections" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-        </entryLink>
         <entryLink name="Assault Weapons" id="35bf-9eba-4167-f4bc" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
         <entryLink name="Melta Bomb" id="94a2-4388-9f08-9ee7" hidden="false" import="true" targetId="101f-9872-9b6f-cfc7" type="selectionEntry">
           <constraints>
@@ -5256,6 +5264,46 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
               </infoLinks>
             </selectionEntry>
           </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Sergeant Type" id="cbb6-1ed1-3b0e-b7bf" collective="false" defaultSelectionEntryId="0102-9e46-e307-d30f" hidden="false" import="true">
+          <constraints>
+            <constraint id="3f36-5917-ca0f-ebba" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="a13e-2a5d-9e0a-8729" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Bladeguard Gravis Sergeant" id="f590-96c0-2d51-3bcb" collective="false" hidden="false" import="true" targetId="554b-8113-0085-fed4" type="selectionEntry">
+              <constraints>
+                <constraint id="5d19-f10b-ffef-33f1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+            <entryLink name="Veteran Sergeant" id="80cd-9561-2909-f166" collective="false" hidden="false" import="true" targetId="99e2-e911-aba3-1722" type="selectionEntry">
+              <constraints>
+                <constraint id="1132-76f2-329b-716b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="pts" typeId="points" value="5"/>
+              </costs>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Bladeguard Gravis Sergeant" id="554b-8113-0085-fed4" collective="false" hidden="false" import="true" page="67" publicationId="4590-6ba9-5482-a1fa" type="unit">
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Assault Weapons" id="d77a-18bb-c2b1-d908" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Space Marine Gravis Sergeant" id="8f02-ce8a-6947-c1ec" hidden="false" targetId="7dba-7f3c-d301-9ece" type="profile"/>
+      </infoLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Weapons" id="e574-3d12-8ee1-ab93" hidden="false">
+          <infoLinks>
+            <infoLink name="Bolt Pistol" id="7524-3616-3418-5ef1" hidden="false" targetId="3741-3592-b694-79b4" type="profile"/>
+            <infoLink name="Storm Shield" id="6aa1-23ab-70c6-b33f" hidden="false" targetId="8743-1b1c-e5ba-ddfe" type="profile"/>
+          </infoLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
