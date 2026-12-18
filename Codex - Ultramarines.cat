@@ -816,7 +816,7 @@ Turret</characteristic>
     </profile>
     <profile name="Space Marine Lieutenant" id="0b70-5236-2d56-a989" hidden="false" page="63" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
-        <characteristic name="Unit Type" typeId="49de-956f-8797-7436">Captain</characteristic>
+        <characteristic name="Unit Type" typeId="49de-956f-8797-7436">Lieutenant</characteristic>
         <characteristic name="M" typeId="4934-7872-3dd7-a8b6">4</characteristic>
         <characteristic name="WS" typeId="dc18-b600-96a9-a4a3">6</characteristic>
         <characteristic name="BS" typeId="f859-88a3-fdd3-b298">6</characteristic>
@@ -830,7 +830,7 @@ Turret</characteristic>
     </profile>
     <profile name="Company Champion" id="0678-8074-7a38-a6a2" hidden="false" page="63" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
-        <characteristic name="Unit Type" typeId="49de-956f-8797-7436">Captain</characteristic>
+        <characteristic name="Unit Type" typeId="49de-956f-8797-7436">Champion</characteristic>
         <characteristic name="M" typeId="4934-7872-3dd7-a8b6">4</characteristic>
         <characteristic name="WS" typeId="dc18-b600-96a9-a4a3">6</characteristic>
         <characteristic name="BS" typeId="f859-88a3-fdd3-b298">6</characteristic>
@@ -5467,7 +5467,7 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
           <modifiers>
             <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
               <conditions>
-                <condition childId="a311-00b5-5330-b2f6" childName="Gravis Armour" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
               </conditions>
             </modifier>
           </modifiers>
