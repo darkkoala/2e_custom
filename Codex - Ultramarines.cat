@@ -2103,20 +2103,7 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
         </entryLink>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Apothecary" id="ca69-c1eb-6cbd-f5a7" hidden="false" targetId="f627-428f-620b-4d6a" type="profile">
-          <modifiers>
-            <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
-              <conditions>
-                <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-              </conditions>
-            </modifier>
-            <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
-              <conditions>
-                <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </infoLink>
+        <infoLink name="Apothecary" id="ca69-c1eb-6cbd-f5a7" hidden="false" targetId="f627-428f-620b-4d6a" type="profile"/>
       </infoLinks>
       <modifiers>
         <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
@@ -5215,6 +5202,18 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
+      <modifiers>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <profiles>
         <profile name="Gravis Armour" id="5fc1-9250-b679-bdd6" hidden="false" typeId="219f-0faa-a2d8-f766" typeName="Unit">
           <characteristics>
