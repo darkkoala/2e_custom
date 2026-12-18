@@ -294,6 +294,18 @@
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">3</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">10</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="14">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Exodite Champion" id="1d95-cae2-d7a3-5cf9" hidden="false" page="73" publicationId="71ba-82e2-d83c-d33d" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -364,6 +376,18 @@
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="14">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Warlock Champion" id="470c-2701-5bfe-d36f" hidden="false" page="73" publicationId="71ba-82e2-d83c-d33d" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -378,6 +402,18 @@
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="14">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Warlock Master" id="067f-13bb-a7ce-442c" hidden="false" page="73" publicationId="71ba-82e2-d83c-d33d" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -392,6 +428,18 @@
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">2</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="14">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Pirate Champion" id="cf91-bb05-53d5-596e" hidden="false" page="73" publicationId="71ba-82e2-d83c-d33d" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -406,6 +454,18 @@
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="14">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Pirate Hero" id="9821-5fb1-a21f-ee3d" hidden="false" page="73" publicationId="71ba-82e2-d83c-d33d" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -420,6 +480,18 @@
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">2</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="14">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Pirate Mighty Hero" id="1563-eb61-aa6f-3246" hidden="false" page="73" publicationId="71ba-82e2-d83c-d33d" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -434,6 +506,18 @@
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">3</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">10</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="14">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Guardian" id="924a-8e45-c703-0d8f" hidden="false" page="74" publicationId="71ba-82e2-d83c-d33d" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -448,6 +532,18 @@
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="14">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Eldar Jetbike" id="d64a-86b5-40fa-080a" hidden="false" page="datafax" publicationId="71ba-82e2-d83c-d33d" typeId="371a-1ec9-2157-1eb6" typeName="Vehicle">
       <characteristics>
@@ -577,6 +673,18 @@
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="14">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Shining Spear Aspect Armour" id="9fc0-b202-241c-5d2c" hidden="false" publicationId="71ba-82e2-d83c-d33d" typeId="4657-2671-1065-d493" typeName="Armour">
       <characteristics>
@@ -679,6 +787,18 @@
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="14">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="00a1-97a9-511c-bc62" childName="Eldar Jetbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Eldar Vyper" id="59bf-d78f-af2b-1661" hidden="false" page="datafax" publicationId="71ba-82e2-d83c-d33d" typeId="371a-1ec9-2157-1eb6" typeName="Vehicle">
       <characteristics>
@@ -2142,10 +2262,6 @@ When Skimmer Cavalry moves, the count as moving as a skimmer at slow speed. They
               </modifiers>
             </entryLink>
           </entryLinks>
-          <infoLinks>
-            <infoLink name="Eldar Jetbike" id="b841-677d-91fa-a6c7" hidden="false" targetId="d64a-86b5-40fa-080a" type="profile"/>
-            <infoLink name="Eldar Jetibke Damage Table" id="8e7b-728a-b907-371f" hidden="false" targetId="9daa-fcbb-5d9e-d47d" type="rule"/>
-          </infoLinks>
           <modifiers>
             <modifier field="points" type="increment" value="20">
               <repeats>
@@ -2153,391 +2269,6 @@ When Skimmer Cavalry moves, the count as moving as a skimmer at slow speed. They
               </repeats>
             </modifier>
           </modifiers>
-          <selectionEntryGroups>
-            <selectionEntryGroup name="Vehicle Wargear Cards" id="66bc-c6d5-df33-5e9b" collective="false" hidden="false" import="true">
-              <selectionEntryGroups>
-                <selectionEntryGroup name="Wargear Cards (Vehicle - Eldar)" id="0ce5-ee71-2561-7310" collective="false" hidden="false" import="true">
-                  <selectionEntries>
-                    <selectionEntry name="Crystalline Web" id="071b-a25f-9a76-0fa7" collective="false" hidden="false" import="true" publicationId="71ba-82e2-d83c-d33d" type="upgrade">
-                      <constraints>
-                        <constraint id="c428-a149-579f-cf80" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                      </constraints>
-                      <costs>
-                        <cost name="pts" typeId="points" value="25"/>
-                      </costs>
-                      <modifiers>
-                        <modifier field="c428-a149-579f-cf80" type="increment" value="1">
-                          <repeats>
-                            <repeat childId="50a1-d3fb-6374-faba" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5a56-49b6-efbf-a4da" shared="true" value="1"/>
-                          </repeats>
-                        </modifier>
-                      </modifiers>
-                      <profiles>
-                        <profile name="Crystalline Web" id="5f0e-3098-1974-be11" hidden="false" publicationId="71ba-82e2-d83c-d33d" typeId="cc8b-49d5-829c-bfaf" typeName="Wargear">
-                          <characteristics>
-                            <characteristic name="Special" typeId="f917-8cd8-7592-47dd">Apply to any location on the vehicle. May purchase multiple times (1x for each vehicle part)
-When the vehicle is penetrated on a section with the web roll on the Crystalline Web table instead of the normal damage for that location</characteristic>
-                          </characteristics>
-                        </profile>
-                      </profiles>
-                      <rules>
-                        <rule name="Crystalline Web Damage Table" id="e86c-bd0c-e0c9-116a" hidden="false" publicationId="71ba-82e2-d83c-d33d">
-                          <description>1-2: Vehicle is unaffected
-3: Any weapons associated with the penetrated location may not fire during your next turn. No further effects
-4-5: Roll a D3 on the penetrated location&apos;s damage table. The web protecting the location is destroyed
-6: Roll a D6 on the penetrated location&apos;s damage table. The web protecting the location is destroyed</description>
-                        </rule>
-                      </rules>
-                    </selectionEntry>
-                    <selectionEntry name="Psycho-Sonic Screamers" id="3cd8-928a-cb3e-37f3" collective="false" hidden="false" import="true" type="upgrade">
-                      <constraints>
-                        <constraint id="eb8d-73af-ccc5-1890" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                      </constraints>
-                      <costs>
-                        <cost name="pts" typeId="points" value="20"/>
-                      </costs>
-                      <infoLinks>
-                        <infoLink name="Terror" id="7a8a-87a5-818a-fc86" hidden="false" targetId="05e0-cd40-2d9e-a9f9" type="rule"/>
-                      </infoLinks>
-                      <modifiers>
-                        <modifier field="hidden" type="set" value="true">
-                          <conditionGroups>
-                            <conditionGroup type="and">
-                              <conditions>
-                                <condition childId="67c5-7ec8-a070-634b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="notInstanceOf" value="0"/>
-                                <condition childId="ea08-c248-0463-9d85" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="notInstanceOf" value="0"/>
-                                <condition childId="6b9c-f8ae-1c7b-ef26" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="notInstanceOf" value="0"/>
-                                <condition childId="3096-5f11-0f43-2ab0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="notInstanceOf" value="0"/>
-                                <condition childId="ce9c-8d5f-4951-2427" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="notInstanceOf" value="0"/>
-                                <condition childId="5943-bd5c-e0a1-518a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="notInstanceOf" value="0"/>
-                              </conditions>
-                            </conditionGroup>
-                          </conditionGroups>
-                        </modifier>
-                        <modifier field="eb8d-73af-ccc5-1890" type="increment" value="1">
-                          <repeats>
-                            <repeat childId="50a1-d3fb-6374-faba" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5a56-49b6-efbf-a4da" shared="true" value="1"/>
-                          </repeats>
-                        </modifier>
-                      </modifiers>
-                      <profiles>
-                        <profile name="Psycho-Sonic Screamers" id="463b-6d2e-c62f-5a73" hidden="false" typeId="cc8b-49d5-829c-bfaf" typeName="Wargear">
-                          <characteristics>
-                            <characteristic name="Special" typeId="f917-8cd8-7592-47dd">Vehicle causes Terror</characteristic>
-                          </characteristics>
-                        </profile>
-                      </profiles>
-                    </selectionEntry>
-                    <selectionEntry name="Talons" id="c378-4701-e828-af2e" collective="false" hidden="false" import="true" type="upgrade">
-                      <constraints>
-                        <constraint id="7b18-6ecf-e9ce-064b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                      </constraints>
-                      <costs>
-                        <cost name="pts" typeId="points" value="30"/>
-                      </costs>
-                      <modifiers>
-                        <modifier field="points" type="increment" value="30">
-                          <conditionGroups>
-                            <conditionGroup type="or">
-                              <conditions>
-                                <condition childId="d89d-0f46-9510-3f43" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="instanceOf" value="1"/>
-                                <condition childId="12dd-3add-ff88-76a5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="instanceOf" value="1"/>
-                              </conditions>
-                            </conditionGroup>
-                          </conditionGroups>
-                        </modifier>
-                        <modifier field="7b18-6ecf-e9ce-064b" type="increment" value="1">
-                          <repeats>
-                            <repeat childId="50a1-d3fb-6374-faba" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5a56-49b6-efbf-a4da" shared="true" value="1"/>
-                          </repeats>
-                        </modifier>
-                      </modifiers>
-                      <profiles>
-                        <profile name="Talons" id="77f0-a141-f51e-39ab" hidden="false" publicationId="71ba-82e2-d83c-d33d" typeId="cc8b-49d5-829c-bfaf" typeName="Wargear">
-                          <characteristics>
-                            <characteristic name="Special" typeId="f917-8cd8-7592-47dd">Talons shoot automatically before close combat attacks against the vehicle are worked out. Roll a D6 for each model in hand to hand combat with the vehicle. On a 4+ the model is hit. If a hit is scored roll a D6. If the score is equal to or more than the target&apos;s Toughness then it suffers 1 Wound with a -2 save modifier.</characteristic>
-                          </characteristics>
-                        </profile>
-                      </profiles>
-                    </selectionEntry>
-                    <selectionEntry name="Crystal Targeting Matrix" id="7b5b-e179-10ba-4f06" collective="false" hidden="false" import="true" type="upgrade">
-                      <constraints>
-                        <constraint id="0b14-2b28-efae-ff16" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                      </constraints>
-                      <costs>
-                        <cost name="pts" typeId="points" value="5"/>
-                      </costs>
-                      <modifiers>
-                        <modifier field="0b14-2b28-efae-ff16" type="increment" value="1">
-                          <repeats>
-                            <repeat childId="50a1-d3fb-6374-faba" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5a56-49b6-efbf-a4da" shared="true" value="1"/>
-                          </repeats>
-                        </modifier>
-                      </modifiers>
-                      <profiles>
-                        <profile name="Crystal Targeting Matrix" id="56eb-77db-2c00-bf3b" hidden="false" typeId="cc8b-49d5-829c-bfaf" typeName="Wargear">
-                          <characteristics>
-                            <characteristic name="Special" typeId="f917-8cd8-7592-47dd">Ignore all to hit modifiers for firing at fast moving targets</characteristic>
-                          </characteristics>
-                        </profile>
-                      </profiles>
-                    </selectionEntry>
-                    <selectionEntry name="Holo-Field" id="6f8c-17cb-e4b9-26ae" collective="false" hidden="false" import="true" type="upgrade">
-                      <constraints>
-                        <constraint id="33c5-06ef-a2ee-8204" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                      </constraints>
-                      <costs>
-                        <cost name="pts" typeId="points" value="35"/>
-                      </costs>
-                      <modifiers>
-                        <modifier field="33c5-06ef-a2ee-8204" type="increment" value="1">
-                          <repeats>
-                            <repeat childId="50a1-d3fb-6374-faba" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5a56-49b6-efbf-a4da" shared="true" value="1"/>
-                          </repeats>
-                        </modifier>
-                      </modifiers>
-                      <profiles>
-                        <profile name="Holo-Field" id="c9c3-5180-c83e-2d9f" hidden="false" typeId="cc8b-49d5-829c-bfaf" typeName="Wargear">
-                          <characteristics>
-                            <characteristic name="Special" typeId="f917-8cd8-7592-47dd">As long as the vehicle is moving, all shots fired at it suffer an additional -1 to hit. If the vehicle comes to a halt or makes a pop up attack then it does not benefit from its holo-field</characteristic>
-                          </characteristics>
-                        </profile>
-                      </profiles>
-                    </selectionEntry>
-                    <selectionEntry name="Spirit Stone" id="00eb-0391-1a47-2021" collective="false" hidden="false" import="true" type="upgrade">
-                      <constraints>
-                        <constraint id="9237-ffe7-cee7-8d30" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                      </constraints>
-                      <costs>
-                        <cost name="pts" typeId="points" value="15"/>
-                      </costs>
-                      <modifiers>
-                        <modifier field="hidden" type="set" value="true">
-                          <conditions>
-                            <condition childId="12dd-3add-ff88-76a5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="instanceOf" value="0"/>
-                          </conditions>
-                        </modifier>
-                        <modifier field="9237-ffe7-cee7-8d30" type="increment" value="1">
-                          <repeats>
-                            <repeat childId="50a1-d3fb-6374-faba" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5a56-49b6-efbf-a4da" shared="true" value="1"/>
-                          </repeats>
-                        </modifier>
-                      </modifiers>
-                      <profiles>
-                        <profile name="Spirit Stone" id="4fb6-5129-ee1c-5efa" hidden="false" publicationId="71ba-82e2-d83c-d33d" typeId="cc8b-49d5-829c-bfaf" typeName="Wargear">
-                          <characteristics>
-                            <characteristic name="Special" typeId="f917-8cd8-7592-47dd">If the vehicle is assaulted psychically, then the attack will be nullified on a 6+. In addition, if one of the crew is killed by any means, then the spirit stone takes over with exactly the same profile as an Eldar Guardian. If the dead crew member is hit again, then the spirit stone is hit instead. It has a Toughness of 4 and 1 Wound.</characteristic>
-                          </characteristics>
-                        </profile>
-                      </profiles>
-                    </selectionEntry>
-                    <selectionEntry name="Spectral Shield" id="134c-9805-e513-5e8a" collective="false" hidden="false" import="true" type="upgrade">
-                      <constraints>
-                        <constraint id="b836-877b-cbdb-afd8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                      </constraints>
-                      <costs>
-                        <cost name="pts" typeId="points" value="15"/>
-                      </costs>
-                      <modifiers>
-                        <modifier field="b836-877b-cbdb-afd8" type="increment" value="1">
-                          <repeats>
-                            <repeat childId="50a1-d3fb-6374-faba" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5a56-49b6-efbf-a4da" shared="true" value="1"/>
-                          </repeats>
-                        </modifier>
-                      </modifiers>
-                      <profiles>
-                        <profile name="Spectral Shield" id="ed6e-7800-8141-fb68" hidden="false" typeId="cc8b-49d5-829c-bfaf" typeName="Wargear">
-                          <characteristics>
-                            <characteristic name="Special" typeId="f917-8cd8-7592-47dd">If the vehicle is hit by a laser weapon, the Eldar player rolls a D6 and subtracts the score from the armour penetration roll</characteristic>
-                          </characteristics>
-                        </profile>
-                      </profiles>
-                    </selectionEntry>
-                    <selectionEntry name="Vectored Engines" id="f813-e931-504a-73ec" collective="false" hidden="false" import="true" type="upgrade">
-                      <constraints>
-                        <constraint id="ffce-e271-1525-578e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                      </constraints>
-                      <costs>
-                        <cost name="pts" typeId="points" value="25"/>
-                      </costs>
-                      <modifiers>
-                        <modifier field="hidden" type="set" value="true">
-                          <conditionGroups>
-                            <conditionGroup type="or">
-                              <conditions>
-                                <condition childId="d89d-0f46-9510-3f43" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="instanceOf" value="1"/>
-                                <condition childId="12dd-3add-ff88-76a5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="instanceOf" value="1"/>
-                              </conditions>
-                            </conditionGroup>
-                          </conditionGroups>
-                        </modifier>
-                        <modifier field="ffce-e271-1525-578e" type="increment" value="1">
-                          <repeats>
-                            <repeat childId="50a1-d3fb-6374-faba" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5a56-49b6-efbf-a4da" shared="true" value="1"/>
-                          </repeats>
-                        </modifier>
-                      </modifiers>
-                      <profiles>
-                        <profile name="Vectored Engines" id="a2cf-fb54-a63a-9a00" hidden="false" typeId="cc8b-49d5-829c-bfaf" typeName="Wargear">
-                          <characteristics>
-                            <characteristic name="Special" typeId="f917-8cd8-7592-47dd">A vehicle fitting with vectored engines may take double the number of turns it is normally allowed to make</characteristic>
-                          </characteristics>
-                        </profile>
-                      </profiles>
-                    </selectionEntry>
-                  </selectionEntries>
-                </selectionEntryGroup>
-                <selectionEntryGroup name="Wargear Cards (Vehicle - Generic)" id="d237-1ad9-217d-179b" collective="false" hidden="false" import="true">
-                  <entryLinks>
-                    <entryLink name="Ablative Armour" id="015f-a28d-badd-a0f8" collective="false" hidden="false" import="true" targetId="26e2-4a44-2602-a3fd" type="selectionEntry">
-                      <constraints>
-                        <constraint id="fa72-5412-e8d3-cd50" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                      </constraints>
-                      <costs>
-                        <cost name="pts" typeId="points" value="15"/>
-                      </costs>
-                      <modifiers>
-                        <modifier field="fa72-5412-e8d3-cd50" type="increment" value="1">
-                          <repeats>
-                            <repeat childId="50a1-d3fb-6374-faba" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5a56-49b6-efbf-a4da" shared="true" value="1"/>
-                          </repeats>
-                        </modifier>
-                      </modifiers>
-                    </entryLink>
-                    <entryLink name="Supercharged Engine" id="2a23-5db8-0131-a838" collective="false" hidden="false" import="true" targetId="4635-9876-cb56-4aab" type="selectionEntry">
-                      <constraints>
-                        <constraint id="2b9d-aabe-f9b9-1f55" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                      </constraints>
-                      <costs>
-                        <cost name="pts" typeId="points" value="5"/>
-                      </costs>
-                      <modifiers>
-                        <modifier field="hidden" type="set" value="true">
-                          <conditionGroups>
-                            <conditionGroup type="and">
-                              <conditions>
-                                <condition childId="bcf7-c063-7aca-a066" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="instanceOf" value="1"/>
-                              </conditions>
-                            </conditionGroup>
-                          </conditionGroups>
-                        </modifier>
-                        <modifier field="2b9d-aabe-f9b9-1f55" type="increment" value="1">
-                          <repeats>
-                            <repeat childId="50a1-d3fb-6374-faba" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5a56-49b6-efbf-a4da" shared="true" value="1"/>
-                          </repeats>
-                        </modifier>
-                      </modifiers>
-                    </entryLink>
-                    <entryLink name="Auto-Launcher" id="7fbf-2af0-1639-096e" collective="false" hidden="false" import="true" targetId="222b-075f-d34c-7093" type="selectionEntry">
-                      <constraints>
-                        <constraint id="a514-c83f-e33a-2124" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                      </constraints>
-                      <costs>
-                        <cost name="pts" typeId="points" value="5"/>
-                      </costs>
-                      <modifiers>
-                        <modifier field="a514-c83f-e33a-2124" type="increment" value="1">
-                          <repeats>
-                            <repeat childId="50a1-d3fb-6374-faba" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5a56-49b6-efbf-a4da" shared="true" value="1"/>
-                          </repeats>
-                        </modifier>
-                      </modifiers>
-                    </entryLink>
-                    <entryLink name="Ceramite Armour" id="7d2f-8f16-872a-5718" collective="false" hidden="false" import="true" targetId="f74f-9e64-38c1-9503" type="selectionEntry">
-                      <constraints>
-                        <constraint id="0b01-e21c-7048-4d20" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                      </constraints>
-                      <costs>
-                        <cost name="pts" typeId="points" value="50"/>
-                      </costs>
-                      <modifiers>
-                        <modifier field="0b01-e21c-7048-4d20" type="increment" value="1">
-                          <repeats>
-                            <repeat childId="50a1-d3fb-6374-faba" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5a56-49b6-efbf-a4da" shared="true" value="1"/>
-                          </repeats>
-                        </modifier>
-                      </modifiers>
-                    </entryLink>
-                    <entryLink name="Electro-Hull" id="3fb6-ac75-4db6-1bb4" collective="false" hidden="false" import="true" targetId="f927-24ed-15ca-0c96" type="selectionEntry">
-                      <constraints>
-                        <constraint id="375e-acf6-7f5d-038f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                      </constraints>
-                      <costs>
-                        <cost name="pts" typeId="points" value="10"/>
-                      </costs>
-                      <modifiers>
-                        <modifier field="375e-acf6-7f5d-038f" type="increment" value="1">
-                          <repeats>
-                            <repeat childId="50a1-d3fb-6374-faba" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5a56-49b6-efbf-a4da" shared="true" value="1"/>
-                          </repeats>
-                        </modifier>
-                      </modifiers>
-                    </entryLink>
-                    <entryLink name="Null-Shield" id="9f9f-9330-77c9-7413" collective="false" hidden="false" import="true" targetId="47cb-e484-5d6a-3911" type="selectionEntry">
-                      <constraints>
-                        <constraint id="2825-8b13-3e51-f3d2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                      </constraints>
-                      <costs>
-                        <cost name="pts" typeId="points" value="35"/>
-                      </costs>
-                      <modifiers>
-                        <modifier field="2825-8b13-3e51-f3d2" type="increment" value="1">
-                          <repeats>
-                            <repeat childId="50a1-d3fb-6374-faba" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5a56-49b6-efbf-a4da" shared="true" value="1"/>
-                          </repeats>
-                        </modifier>
-                      </modifiers>
-                    </entryLink>
-                    <entryLink name="Reinforced Armour" id="a1a4-6f7e-7bd2-5750" collective="false" hidden="false" import="true" targetId="fa44-ccaf-6c06-bed4" type="selectionEntry">
-                      <constraints>
-                        <constraint id="9c5e-8566-7a48-2bbb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                      </constraints>
-                      <costs>
-                        <cost name="pts" typeId="points" value="10"/>
-                      </costs>
-                      <modifiers>
-                        <modifier field="9c5e-8566-7a48-2bbb" type="increment" value="1">
-                          <repeats>
-                            <repeat childId="50a1-d3fb-6374-faba" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5a56-49b6-efbf-a4da" shared="true" value="1"/>
-                          </repeats>
-                        </modifier>
-                      </modifiers>
-                    </entryLink>
-                    <entryLink name="Searchlight" id="e558-d2c4-ccf9-f365" collective="false" hidden="false" import="true" targetId="64e7-1568-72da-bd59" type="selectionEntry">
-                      <constraints>
-                        <constraint id="a13b-bc7d-14c8-710e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                      </constraints>
-                      <costs>
-                        <cost name="pts" typeId="points" value="5"/>
-                      </costs>
-                      <modifiers>
-                        <modifier field="a13b-bc7d-14c8-710e" type="increment" value="1">
-                          <repeats>
-                            <repeat childId="50a1-d3fb-6374-faba" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5a56-49b6-efbf-a4da" shared="true" value="1"/>
-                          </repeats>
-                        </modifier>
-                      </modifiers>
-                    </entryLink>
-                    <entryLink name="Vortex Detonator" id="1850-16fd-7813-b18f" collective="false" hidden="false" import="true" targetId="2976-4443-5709-a1a6" type="selectionEntry">
-                      <constraints>
-                        <constraint id="a760-a4ad-f85f-3978" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                      </constraints>
-                      <costs>
-                        <cost name="pts" typeId="points" value="50"/>
-                      </costs>
-                      <modifiers>
-                        <modifier field="a760-a4ad-f85f-3978" type="increment" value="1">
-                          <repeats>
-                            <repeat childId="50a1-d3fb-6374-faba" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5a56-49b6-efbf-a4da" shared="true" value="1"/>
-                          </repeats>
-                        </modifier>
-                      </modifiers>
-                    </entryLink>
-                  </entryLinks>
-                </selectionEntryGroup>
-              </selectionEntryGroups>
-            </selectionEntryGroup>
-          </selectionEntryGroups>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
