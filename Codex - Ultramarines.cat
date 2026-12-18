@@ -39,6 +39,7 @@
     <entryLink name="Legion of the Damned" id="770b-0f6c-3fc5-36e7" collective="false" hidden="false" import="true" targetId="f319-a6b6-5a68-93de" type="selectionEntry"/>
     <entryLink name="Space Marine Combat Squad" id="cb70-5453-cea8-0d26" collective="false" hidden="false" import="true" targetId="0255-ad3f-50ec-4514" type="selectionEntry"/>
     <entryLink name="Aggressor Squad" id="1c30-67e5-0444-7ead" collective="false" hidden="false" import="true" targetId="3a6c-a7f8-2fc0-2f8a" type="selectionEntry"/>
+    <entryLink name="Eradicator Squad" id="4354-59a2-126d-d27b" hidden="false" import="true" targetId="7685-5d7b-134e-6a5f" type="selectionEntry"/>
   </entryLinks>
   <forceEntries>
     <forceEntry name="Ultramarines" id="4e7e-9512-b2cc-1777" hidden="false">
