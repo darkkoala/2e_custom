@@ -969,12 +969,12 @@ In close combat opponents must roll 2D6 and score equal to or less than their Le
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="14">
           <conditions>
-            <condition childId="51f3-b6ff-edc3-f516" childName="Mount on Jetbikes" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="4364-ca9d-df10-19b6" childName=" Mount on Jetbikes" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="51f3-b6ff-edc3-f516" childName="Mount on Jetbikes" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="4364-ca9d-df10-19b6" childName=" Mount on Jetbikes" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
