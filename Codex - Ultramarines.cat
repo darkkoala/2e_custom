@@ -783,20 +783,6 @@ Turret</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
     </profile>
-    <profile name="Gravis Armour" id="34bc-d8a4-5909-9720" hidden="false" typeId="219f-0faa-a2d8-f766" typeName="Unit">
-      <characteristics>
-        <characteristic name="Unit Type" typeId="49de-956f-8797-7436">Space Marines</characteristic>
-        <characteristic name="M" typeId="4934-7872-3dd7-a8b6">4</characteristic>
-        <characteristic name="WS" typeId="dc18-b600-96a9-a4a3">4</characteristic>
-        <characteristic name="BS" typeId="f859-88a3-fdd3-b298">4</characteristic>
-        <characteristic name="S" typeId="5916-04ef-0fd1-6557">4</characteristic>
-        <characteristic name="T" typeId="2e7d-2383-f92f-16f9">5</characteristic>
-        <characteristic name="W" typeId="ce31-f767-c572-72cc">2</characteristic>
-        <characteristic name="I" typeId="a9b1-bae9-25d0-fdbf">4</characteristic>
-        <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
-        <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
-      </characteristics>
-    </profile>
   </sharedProfiles>
   <sharedRules>
     <rule name="Space Marine Captain" id="a062-3411-7dbb-6498" hidden="false" page="63" publicationId="4590-6ba9-5482-a1fa">
@@ -2404,7 +2390,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
             <constraint id="cac3-cd8c-44f2-c190" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Power Armour" id="9f90-19db-4f9a-d236" collective="false" hidden="false" import="true" targetId="ccac-ef01-d557-349f" type="selectionEntry">
+            <entryLink name="Gravis Armour" id="9f90-19db-4f9a-d236" collective="false" hidden="false" import="true" targetId="9f98-ce8f-896d-2fc5" type="selectionEntry">
               <constraints>
                 <constraint id="d608-83ce-3632-6943" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
@@ -5031,7 +5017,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         <categoryLink name="Ultramarines" id="a57d-71ec-664d-924e" hidden="false" primary="false" targetId="6186-0c50-3540-dc37"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="180"/>
+        <cost name="pts" typeId="points" value="0"/>
       </costs>
       <modifiers>
         <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
@@ -5041,52 +5027,78 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Gravis Marines" id="b731-d277-63fd-40b8" collective="false" hidden="false" import="true" sortIndex="0" type="upgrade">
+        <selectionEntry name="Aggressor Marines" id="6555-e51e-23b4-26af" hidden="false" import="true" type="upgrade">
           <constraints>
-            <constraint id="0332-f10f-907d-7075" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="6"/>
-            <constraint id="0303-2c1b-ba14-fca5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3"/>
+            <constraint id="f239-a32d-b3e2-017f" field="selections" scope="parent" shared="true" type="min" value="3"/>
+            <constraint id="85c2-8064-4084-fe1b" field="selections" scope="parent" shared="true" type="max" value="6"/>
           </constraints>
           <costs>
             <cost name="pts" typeId="points" value="60"/>
           </costs>
-          <infoLinks>
-            <infoLink name="Space Marine in Gravis Armour" id="3ada-5366-b355-134e" hidden="false" targetId="34bc-d8a4-5909-9720" type="profile"/>
-          </infoLinks>
+          <entryLinks>
+            <entryLink name="Gravis Armour" id="bd6e-cb80-5551-d408" hidden="false" import="true" targetId="9f98-ce8f-896d-2fc5" type="selectionEntry"/>
+          </entryLinks>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armour" id="94d3-0e0d-1219-4cee" collective="false" defaultSelectionEntryId="6413-61fd-e0dc-bdc1" hidden="false" import="true">
+        <selectionEntryGroup name="Armour" id="f036-d9f3-2930-d0f5" hidden="false">
           <constraints>
-            <constraint id="fed2-7b68-abe7-d6fd" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-            <constraint id="4fb5-035c-0ef3-2d6c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="16a9-d524-6984-21d3" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="20cf-0c8c-54fe-1d87" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
-          <entryLinks>
-            <entryLink name="Gravis Armour" id="2abd-67e4-764c-22e3" collective="false" hidden="false" import="true" targetId="ccac-ef01-d557-349f" type="selectionEntry">
+          <selectionEntries>
+            <selectionEntry name="Gravis Armour" id="c8e0-d438-1296-9531" hidden="false" import="true" type="upgrade">
               <constraints>
-                <constraint id="2952-96e2-3239-21b6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="2773-77b7-9c84-d19d" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <infoLinks>
-                <infoLink name="Storm Bolter" id="5b2d-c68b-228e-6d67" hidden="false" targetId="441c-9516-16ec-a3b5" type="profile"/>
-                <infoLink name="Gravis Armour" id="a567-26c3-c1f7-0457" hidden="false" targetId="34bc-d8a4-5909-9720" type="profile"/>
-                <infoLink name="Power Fist" id="1b2f-5927-d462-9b7c" hidden="false" targetId="5e34-66fe-b6f9-a7da" type="profile"/>
+                <infoLink name="Storm Bolter" id="7643-2ab5-68a4-70e8" hidden="false" targetId="441c-9516-16ec-a3b5" type="profile"/>
+                <infoLink name="Power Fist" id="42ab-dca3-762a-59da" hidden="false" targetId="5e34-66fe-b6f9-a7da" type="profile"/>
               </infoLinks>
-            </entryLink>
-          </entryLinks>
+            </selectionEntry>
+          </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Sergeant Type" id="1175-1d71-589f-bbd3" collective="false" defaultSelectionEntryId="eca4-0616-aa6b-fc75" hidden="false" import="true">
-          <constraints>
-            <constraint id="9d81-3c92-d0ba-7461" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-            <constraint id="7468-759b-1a89-6c13" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
-          </constraints>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Space Marine Gravis Sergeant" id="3f0f-4d66-ffa8-64b0" collective="false" hidden="false" import="true" page="67" publicationId="4590-6ba9-5482-a1fa" type="unit">
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="Space Marine Sergeant" id="04ab-1037-32fb-c5c1" hidden="false" targetId="f22f-ed2a-07c7-3ee1" type="profile"/>
+      </infoLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Weapons" id="3f95-260c-1f3b-0d64" collective="false" hidden="false" import="true">
           <entryLinks>
-            <entryLink name="Space Marine Sergeant" id="8d92-83b9-3d11-5dce" collective="false" hidden="false" import="true" targetId="4734-78a9-8b21-702e" type="selectionEntry">
-              <constraints>
-                <constraint id="f90f-8882-182f-176c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-              </constraints>
-            </entryLink>
+            <entryLink name="Aggressor Grenade Launchers" id="268a-ee8b-884e-e0c8" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Gravis Armour" id="9f98-ce8f-896d-2fc5" collective="false" hidden="false" import="true" publicationId="4590-6ba9-5482-a1fa" type="upgrade">
+      <constraints>
+        <constraint id="51ff-1a9b-8fab-14c9" field="selections" scope="parent" shared="true" type="min" value="1"/>
+        <constraint id="aa20-9ec2-670a-ce64" field="selections" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <profiles>
+        <profile name="Gravis Armour" id="5fc1-9250-b679-bdd6" hidden="false" typeId="219f-0faa-a2d8-f766" typeName="Unit">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="49de-956f-8797-7436"/>
+            <characteristic name="M" typeId="4934-7872-3dd7-a8b6">4</characteristic>
+            <characteristic name="WS" typeId="dc18-b600-96a9-a4a3">4</characteristic>
+            <characteristic name="BS" typeId="f859-88a3-fdd3-b298">4</characteristic>
+            <characteristic name="S" typeId="5916-04ef-0fd1-6557">4</characteristic>
+            <characteristic name="T" typeId="2e7d-2383-f92f-16f9">5</characteristic>
+            <characteristic name="W" typeId="ce31-f767-c572-72cc">2</characteristic>
+            <characteristic name="I" typeId="a9b1-bae9-25d0-fdbf">4</characteristic>
+            <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
+            <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
