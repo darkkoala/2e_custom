@@ -5180,7 +5180,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         </selectionEntryGroup>
         <selectionEntryGroup name="Weapon Upgrades" id="284c-015c-814f-8de1" hidden="false">
           <selectionEntries>
-            <selectionEntry name="Multi-Melta" id="35c9-341f-524d-7ff6" hidden="false" import="true" type="upgrade">
+            <selectionEntry name="Replace Heavy Bolter with Multi-Melta" id="35c9-341f-524d-7ff6" hidden="false" import="true" type="upgrade">
               <costs>
                 <cost name="pts" typeId="points" value="50"/>
               </costs>
