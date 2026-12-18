@@ -963,6 +963,11 @@ Turret</characteristic>
             <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
       </modifiers>
     </profile>
     <profile name="Company Champion" id="0678-8074-7a38-a6a2" hidden="false" page="63" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
