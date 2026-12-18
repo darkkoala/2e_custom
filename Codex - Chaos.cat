@@ -3119,7 +3119,7 @@ The launcher cannot be hit separetely but any hit which penetrates the body will
           <modifiers>
             <modifier field="hidden" type="set" value="true">
               <conditions>
-                <condition childId="365e-6c8c-140d-7c02" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="notEqualTo" value="1"/>
+                <condition childId="b2dc-8590-0aad-3f28" childName="Chaos Terminator Armour" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="1"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -3221,13 +3221,13 @@ The launcher cannot be hit separetely but any hit which penetrates the body will
               <constraints>
                 <constraint id="00cd-d5d7-c7a7-383a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
-              <entryLinks>
-                <entryLink name="Power Armour" id="0ec1-cb14-797a-bcf5" hidden="false" import="true" targetId="223b-6b82-1907-d976" type="selectionEntry"/>
-              </entryLinks>
               <infoLinks>
                 <infoLink name="Bolt Pistol" id="e51f-7790-8c0e-6991" hidden="false" targetId="3741-3592-b694-79b4" type="profile"/>
                 <infoLink name="Frag Grenade" id="2107-34f9-dd77-851f" hidden="false" targetId="122b-b17a-4e87-5994" type="profile"/>
               </infoLinks>
+              <modifiers>
+                <modifier field="2b3c-98b8-49bc-d086" type="set" value="0"/>
+              </modifiers>
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>

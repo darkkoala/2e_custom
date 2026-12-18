@@ -1798,9 +1798,16 @@ the player‘s movement phase and may not return later in the game.</description
       </rules>
     </selectionEntry>
     <selectionEntry name="Power Armour" id="223b-6b82-1907-d976" collective="false" hidden="false" import="true" page="67" publicationId="06e5-8e36-e8c8-aec3" type="upgrade">
+      <constraints>
+        <constraint id="2b3c-98b8-49bc-d086" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+        <constraint id="33b5-f5e6-b83a-0774" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
+      <infoLinks>
+        <infoLink name="Power Armour" id="88ce-e408-edef-b7f8" hidden="false" targetId="3f80-695d-2a45-93e8" type="profile"/>
+      </infoLinks>
     </selectionEntry>
     <selectionEntry name="Chainsword" id="0bf9-3a64-2700-ff30" collective="false" hidden="false" import="true" page="7" publicationId="06e5-8e36-e8c8-aec3" type="upgrade">
       <costs>
