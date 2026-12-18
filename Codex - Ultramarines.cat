@@ -1004,7 +1004,20 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
       </entryLinks>
       <infoLinks>
         <infoLink name="Space Marine Captain" id="f9cf-b065-2ef3-121d" hidden="false" targetId="a062-3411-7dbb-6498" type="rule"/>
-        <infoLink name="Space Marine Captain" id="202b-c22a-7fa4-a389" hidden="false" targetId="cb12-f2d1-4d04-b663" type="profile"/>
+        <infoLink name="Space Marine Captain" id="202b-c22a-7fa4-a389" hidden="false" targetId="cb12-f2d1-4d04-b663" type="profile">
+          <modifiers>
+            <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+              <conditions>
+                <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+              <conditions>
+                <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </infoLink>
       </infoLinks>
       <modifiers>
         <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
@@ -1033,6 +1046,15 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
               <constraints>
                 <constraint id="8232-c82f-0c41-2bc6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
+            </entryLink>
+            <entryLink name="Gravis Armour" id="e05b-f937-ffef-4dc1" collective="false" hidden="false" import="true" targetId="9d03-d245-8290-b2fc" type="selectionEntry">
+              <constraints>
+                <constraint id="f21a-6ae0-33b8-c724" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Frag Grenade" id="a07d-6bcc-8fde-0fc2" hidden="false" targetId="122b-b17a-4e87-5994" type="profile"/>
+                <infoLink name="Bolt Pistol" id="398e-5638-8aab-c405" hidden="false" targetId="3741-3592-b694-79b4" type="profile"/>
+              </infoLinks>
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
