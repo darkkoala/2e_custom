@@ -974,7 +974,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         </selectionEntryGroup>
         <selectionEntryGroup name="Weapons" id="f6e3-9541-a1a1-46f2" collective="false" hidden="false" import="true">
           <entryLinks>
-            <entryLink name="Assault Weapons" id="c373-7f18-dc19-46ad" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup">
+            <entryLink name="Aggressor Grenade Launchers" id="c373-7f18-dc19-46ad" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup">
               <modifiers>
                 <modifier field="hidden" type="set" value="true">
                   <conditionGroups>
@@ -1566,7 +1566,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         </selectionEntryGroup>
         <selectionEntryGroup name="Weapons" id="6a7d-88f2-050f-061e" collective="false" hidden="false" import="true">
           <entryLinks>
-            <entryLink name="Assault Weapons" id="c2c8-7ec6-63f5-f6af" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup">
+            <entryLink name="Aggressor Grenade Launchers" id="c2c8-7ec6-63f5-f6af" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup">
               <modifiers>
                 <modifier field="hidden" type="set" value="true">
                   <conditionGroups>
@@ -1695,7 +1695,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         </selectionEntryGroup>
         <selectionEntryGroup name="Weapons" id="c9e8-f5a7-3502-ed5d" collective="false" hidden="false" import="true">
           <entryLinks>
-            <entryLink name="Assault Weapons" id="4b1a-17c0-dc18-5c81" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup">
+            <entryLink name="Aggressor Grenade Launchers" id="4b1a-17c0-dc18-5c81" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup">
               <modifiers>
                 <modifier field="hidden" type="set" value="true">
                   <conditionGroups>
@@ -1948,7 +1948,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         </selectionEntryGroup>
         <selectionEntryGroup name="Weapons" id="71fc-55a4-fc1f-7a58" collective="false" hidden="false" import="true">
           <entryLinks>
-            <entryLink name="Assault Weapons" id="f640-4be6-c4ec-aebd" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup">
+            <entryLink name="Aggressor Grenade Launchers" id="f640-4be6-c4ec-aebd" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup">
               <modifiers>
                 <modifier field="hidden" type="set" value="true">
                   <conditionGroups>
@@ -2051,7 +2051,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         </selectionEntryGroup>
         <selectionEntryGroup name="Weapons" id="4310-80cf-dbf3-fd59" collective="false" hidden="false" import="true">
           <entryLinks>
-            <entryLink name="Assault Weapons" id="0675-5c35-cb39-2ee1" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup">
+            <entryLink name="Aggressor Grenade Launchers" id="0675-5c35-cb39-2ee1" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup">
               <modifiers>
                 <modifier field="hidden" type="set" value="true">
                   <conditionGroups>
@@ -2155,7 +2155,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         </selectionEntryGroup>
         <selectionEntryGroup name="Weapons" id="1b1b-4b1f-c990-1f85" collective="false" hidden="false" import="true">
           <entryLinks>
-            <entryLink name="Assault Weapons" id="d351-891b-1795-93b8" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup">
+            <entryLink name="Aggressor Grenade Launchers" id="d351-891b-1795-93b8" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup">
               <modifiers>
                 <modifier field="hidden" type="set" value="true">
                   <conditionGroups>
@@ -2240,7 +2240,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         </selectionEntryGroup>
         <selectionEntryGroup name="Weapons" id="f6ec-1095-ee2e-fb85" collective="false" hidden="false" import="true">
           <entryLinks>
-            <entryLink name="Assault Weapons" id="2da9-b383-038d-8966" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup">
+            <entryLink name="Aggressor Grenade Launchers" id="2da9-b383-038d-8966" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup">
               <modifiers>
                 <modifier field="hidden" type="set" value="true">
                   <conditionGroups>
@@ -2412,7 +2412,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         </selectionEntryGroup>
         <selectionEntryGroup name="Weapons" id="e09c-de6a-0971-4674" collective="false" hidden="false" import="true">
           <entryLinks>
-            <entryLink name="Assault Weapons" id="bc0c-5757-1c89-ea15" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
+            <entryLink name="Aggressor Grenade Launchers" id="bc0c-5757-1c89-ea15" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -2777,7 +2777,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
             <modifier field="43f4-7d87-21e2-f623" type="set" value="2"/>
           </modifiers>
         </entryLink>
-        <entryLink name="Assault Weapons" id="2759-f939-886e-5375" collective="false" hidden="false" import="true" targetId="e32a-1a8b-cbdf-9571" type="selectionEntryGroup"/>
+        <entryLink name="Assault Weapons" id="2759-f939-886e-5375" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
@@ -3034,7 +3034,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         </selectionEntryGroup>
         <selectionEntryGroup name="Weapons" id="5403-3938-72c9-1d72" collective="false" hidden="false" import="true">
           <entryLinks>
-            <entryLink name="Assault Weapons" id="095d-1e60-8681-6325" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
+            <entryLink name="Aggressor Grenade Launchers" id="095d-1e60-8681-6325" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
             <entryLink name="Scout Weapons" id="6547-4798-f894-d599" collective="false" hidden="false" import="true" targetId="e933-2bc4-7e49-d5e1" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntryGroup>
@@ -3228,7 +3228,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         </selectionEntryGroup>
         <selectionEntryGroup name="Assault Weapons for bikers" id="89c9-dcd1-0195-4d17" collective="false" hidden="false" import="true">
           <entryLinks>
-            <entryLink name="Assault Weapons" id="a617-fbc4-3754-ba54" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
+            <entryLink name="Aggressor Grenade Launchers" id="a617-fbc4-3754-ba54" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -3375,7 +3375,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         </selectionEntryGroup>
         <selectionEntryGroup name="Assault Weapons for bikers" id="df8b-2fbc-3249-2f68" collective="false" hidden="false" import="true">
           <entryLinks>
-            <entryLink name="Assault Weapons" id="7bc2-28fa-7a04-4c6e" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
+            <entryLink name="Aggressor Grenade Launchers" id="7bc2-28fa-7a04-4c6e" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -4173,7 +4173,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
       <selectionEntryGroups>
         <selectionEntryGroup name="Crew weapons" id="a528-19c3-b153-6582" collective="false" hidden="false" import="true">
           <entryLinks>
-            <entryLink name="Assault Weapons" id="a6f3-ddf2-e870-fae2" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
+            <entryLink name="Aggressor Grenade Launchers" id="a6f3-ddf2-e870-fae2" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
           </entryLinks>
           <selectionEntryGroups>
             <selectionEntryGroup name="Max 2 special weapons" id="5118-d810-dfc1-ea17" collective="false" hidden="false" import="true">
@@ -4445,7 +4445,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         </selectionEntryGroup>
         <selectionEntryGroup name="Weapons" id="d4a6-249d-e686-e8e1" collective="false" hidden="false" import="true">
           <entryLinks>
-            <entryLink name="Assault Weapons" id="1f7b-c11e-3d8a-f9ea" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
+            <entryLink name="Aggressor Grenade Launchers" id="1f7b-c11e-3d8a-f9ea" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
             <entryLink name="Special Weapons" id="18ee-f911-bc82-7a21" collective="false" hidden="false" import="true" targetId="717e-c382-eaca-bd29" type="selectionEntryGroup">
               <constraints>
                 <constraint id="259b-b885-e43c-12ac" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
@@ -4657,7 +4657,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         </selectionEntryGroup>
         <selectionEntryGroup name="Weapons" id="27e9-f6c2-a43a-8173" collective="false" hidden="false" import="true">
           <entryLinks>
-            <entryLink name="Assault Weapons" id="02e7-e28f-fa5c-0ef0" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
+            <entryLink name="Aggressor Grenade Launchers" id="02e7-e28f-fa5c-0ef0" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -4719,7 +4719,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         </selectionEntryGroup>
         <selectionEntryGroup name="Weapons" id="2407-6b9b-3ba6-54af" collective="false" hidden="false" import="true">
           <entryLinks>
-            <entryLink name="Assault Weapons" id="1f74-72fb-5b46-e9f7" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
+            <entryLink name="Aggressor Grenade Launchers" id="1f74-72fb-5b46-e9f7" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
             <entryLink name="Grenades" id="508c-f70d-1cfd-3502" collective="false" hidden="false" import="true" targetId="e531-ba57-c468-3f1f" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntryGroup>
@@ -4858,7 +4858,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
               <selectionEntryGroups>
                 <selectionEntryGroup name="Assault Weapons and 1 Special Weapon" id="fdf2-1048-4b62-8902" collective="false" hidden="false" import="true">
                   <entryLinks>
-                    <entryLink name="Assault Weapons" id="f89b-7d02-a5b6-805d" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
+                    <entryLink name="Aggressor Grenade Launchers" id="f89b-7d02-a5b6-805d" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
                     <entryLink name="Special Weapons" id="d4dd-7ba6-9732-35d7" collective="false" hidden="false" import="true" targetId="717e-c382-eaca-bd29" type="selectionEntryGroup">
                       <constraints>
                         <constraint id="4034-c6ca-c4fd-fa39" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
@@ -5007,7 +5007,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         </selectionEntryGroup>
         <selectionEntryGroup name="Weapons" id="4ffd-1ad5-0348-640b" collective="false" hidden="false" import="true">
           <entryLinks>
-            <entryLink name="Assault Weapons" id="7dcc-0c48-ebe3-f436" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
+            <entryLink name="Aggressor Grenade Launchers" id="7dcc-0c48-ebe3-f436" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -5363,14 +5363,46 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         <entryLink name="Power Fist" id="3dd0-1be4-f4c1-abdf" collective="false" hidden="false" import="true" targetId="d6c8-382a-4d74-36af" type="selectionEntry"/>
       </entryLinks>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Aggressor Grenade Launchers" id="cd0a-6a8d-1f46-a6db" collective="false" hidden="false" import="true">
-      <constraints>
-        <constraint id="b2a9-d7a2-206b-2ea5" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
+    <selectionEntryGroup name="Assault Weapons" id="cd0a-6a8d-1f46-a6db" collective="false" hidden="false" import="true">
       <entryLinks>
-        <entryLink name="Grenade Launcher" id="61b5-93de-8c56-ce7c" collective="false" hidden="false" import="true" targetId="3ca8-39e7-2673-786f" type="selectionEntry">
+        <entryLink name="Bolt Pistol" id="3c21-aeb3-60d3-6634" collective="false" hidden="false" import="true" targetId="b5bb-7853-53cb-bec4" type="selectionEntry">
+          <costs>
+            <cost name="pts" typeId="points" value="2"/>
+          </costs>
+        </entryLink>
+        <entryLink name="Chainsword" id="9542-1524-2224-3920" collective="false" hidden="false" import="true" targetId="0bf9-3a64-2700-ff30" type="selectionEntry">
+          <costs>
+            <cost name="pts" typeId="points" value="2"/>
+          </costs>
+        </entryLink>
+        <entryLink name="Hand Flamer" id="53bf-7e4f-63e5-bc11" collective="false" hidden="false" import="true" targetId="2e7d-f34c-b6c8-8d78" type="selectionEntry">
+          <costs>
+            <cost name="pts" typeId="points" value="7"/>
+          </costs>
+        </entryLink>
+        <entryLink name="Plasma Pistol" id="1c7f-2b5a-d7a9-d8c3" collective="false" hidden="false" import="true" targetId="87cb-d8fc-1889-18a9" type="selectionEntry">
           <costs>
             <cost name="pts" typeId="points" value="5"/>
+          </costs>
+        </entryLink>
+        <entryLink name="Power Axe" id="35d4-2371-fb9f-79e8" collective="false" hidden="false" import="true" targetId="b690-d341-fa77-01b8" type="selectionEntry">
+          <costs>
+            <cost name="pts" typeId="points" value="7"/>
+          </costs>
+        </entryLink>
+        <entryLink name="Power Fist" id="7006-b06d-1277-1c4a" collective="false" hidden="false" import="true" targetId="d6c8-382a-4d74-36af" type="selectionEntry">
+          <costs>
+            <cost name="pts" typeId="points" value="10"/>
+          </costs>
+        </entryLink>
+        <entryLink name="Power Maul" id="48bf-21a7-4f15-f573" collective="false" hidden="false" import="true" targetId="f721-a663-b7be-011f" type="selectionEntry">
+          <costs>
+            <cost name="pts" typeId="points" value="6"/>
+          </costs>
+        </entryLink>
+        <entryLink name="Power Sword" id="a6d5-f258-af4b-acbc" collective="false" hidden="false" import="true" targetId="4e44-58a0-2af5-519c" type="selectionEntry">
+          <costs>
+            <cost name="pts" typeId="points" value="6"/>
           </costs>
         </entryLink>
       </entryLinks>
@@ -5988,62 +6020,6 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         <entryLink name="Wargear Cards (Vehicle - Generic)" id="2b46-6934-e500-a93e" collective="false" hidden="false" import="true" targetId="52d8-9a1c-a258-0ed7" type="selectionEntryGroup"/>
         <entryLink name="Wargear Cards (Vehicle - Imperial)" id="acf3-c36b-e57e-6e2b" collective="false" hidden="false" import="true" targetId="82c3-269d-da81-2d2a" type="selectionEntryGroup"/>
         <entryLink name="Wargear Cards (Vehicle - Space Marines)" id="a50e-9ab6-b129-b56e" collective="false" hidden="false" import="true" targetId="59c4-82a9-5921-bdef" type="selectionEntryGroup"/>
-      </entryLinks>
-    </selectionEntryGroup>
-    <selectionEntryGroup name="Assault Weapons" id="e32a-1a8b-cbdf-9571" collective="false" hidden="false" import="true" page="61" publicationId="4590-6ba9-5482-a1fa">
-      <entryLinks>
-        <entryLink name="Bolt Pistol" id="5068-1f07-e1c9-b7b1" collective="false" hidden="false" import="true" targetId="b5bb-7853-53cb-bec4" type="selectionEntry">
-          <costs>
-            <cost name="pts" typeId="points" value="2"/>
-          </costs>
-        </entryLink>
-        <entryLink name="Power Axe" id="2f28-fa73-1829-6ec9" collective="false" hidden="false" import="true" targetId="b690-d341-fa77-01b8" type="selectionEntry">
-          <costs>
-            <cost name="pts" typeId="points" value="7"/>
-          </costs>
-        </entryLink>
-        <entryLink name="Power Fist" id="a6d1-530b-486d-977d" collective="false" hidden="false" import="true" targetId="d6c8-382a-4d74-36af" type="selectionEntry">
-          <costs>
-            <cost name="pts" typeId="points" value="10"/>
-          </costs>
-        </entryLink>
-        <entryLink name="Power Maul" id="a3b1-8f08-d483-9798" collective="false" hidden="false" import="true" targetId="f721-a663-b7be-011f" type="selectionEntry">
-          <costs>
-            <cost name="pts" typeId="points" value="6"/>
-          </costs>
-        </entryLink>
-        <entryLink name="Power Sword" id="5e09-7c32-a1df-80c7" collective="false" hidden="false" import="true" targetId="4e44-58a0-2af5-519c" type="selectionEntry">
-          <costs>
-            <cost name="pts" typeId="points" value="6"/>
-          </costs>
-        </entryLink>
-        <entryLink name="Chainsword" id="3cf9-f2a7-e132-2525" collective="false" hidden="false" import="true" targetId="0bf9-3a64-2700-ff30" type="selectionEntry">
-          <costs>
-            <cost name="pts" typeId="points" value="2"/>
-          </costs>
-        </entryLink>
-        <entryLink name="Hand Flamer" id="69ca-065c-d88a-1dd0" collective="false" hidden="false" import="true" targetId="2e7d-f34c-b6c8-8d78" type="selectionEntry">
-          <costs>
-            <cost name="pts" typeId="points" value="7"/>
-          </costs>
-        </entryLink>
-        <entryLink name="Plasma Pistol" id="aa59-b574-bd7c-821b" collective="false" hidden="false" import="true" targetId="87cb-d8fc-1889-18a9" type="selectionEntry">
-          <costs>
-            <cost name="pts" typeId="points" value="5"/>
-          </costs>
-        </entryLink>
-      </entryLinks>
-    </selectionEntryGroup>
-    <selectionEntryGroup name="Aggressor Heavy Flamers" id="5ee3-4d5b-28be-37b6" collective="false" hidden="false" import="true">
-      <constraints>
-        <constraint id="b6fd-2336-7aa1-164e" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Heavy Flamer" id="c8a8-1288-cff8-f764" collective="false" hidden="false" import="true" targetId="4da3-a884-c204-2800" type="selectionEntry">
-          <costs>
-            <cost name="pts" typeId="points" value="14"/>
-          </costs>
-        </entryLink>
       </entryLinks>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
