@@ -5209,6 +5209,14 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
           </constraints>
         </entryLink>
         <entryLink name="Assault Weapons" id="35bf-9eba-4167-f4bc" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
+        <entryLink name="Melta Bomb" id="94a2-4388-9f08-9ee7" hidden="false" import="true" targetId="101f-9872-9b6f-cfc7" type="selectionEntry">
+          <constraints>
+            <constraint id="9631-3172-2698-0d98" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="name" type="set" value="Melta Bombs for squad"/>
+          </modifiers>
+        </entryLink>
       </entryLinks>
       <modifiers>
         <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
@@ -5229,18 +5237,6 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
           <entryLinks>
             <entryLink name="Gravis Armour" id="adef-7f12-54d9-2e3d" hidden="false" import="true" targetId="9f98-ce8f-896d-2fc5" type="selectionEntry"/>
           </entryLinks>
-        </selectionEntry>
-        <selectionEntry name="Melta Bomb" id="d487-786d-937a-aec8" hidden="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="points" value="50"/>
-          </costs>
-          <infoLinks>
-            <infoLink name="Melta Bomb" id="d5ce-0158-146a-62eb" hidden="false" targetId="ef19-58bd-14d1-0540" type="profile"/>
-            <infoLink name="Melta Bomb" id="bbe8-fabd-9c69-afb3" hidden="false" targetId="27e7-ea95-f9b1-91be" type="rule"/>
-          </infoLinks>
-          <modifiers>
-            <modifier field="name" type="set" value="Melta Bombs for squad"/>
-          </modifiers>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
