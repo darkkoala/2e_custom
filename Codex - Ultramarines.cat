@@ -328,6 +328,18 @@ If a Space Marine squad  is shaken and fails a  further Break test then it is br
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Techmarine" id="9a85-1f35-89ef-da33" hidden="false" page="65" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -5202,18 +5214,6 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
-      <modifiers>
-        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
-          <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
-          <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile name="Gravis Armour" id="5fc1-9250-b679-bdd6" hidden="false" typeId="219f-0faa-a2d8-f766" typeName="Unit">
           <characteristics>
