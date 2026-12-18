@@ -2721,6 +2721,36 @@ The launcher cannot be hit separetely but any hit which penetrates the body will
                 <condition childId="223b-6b82-1907-d976" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="notEqualTo" value="1"/>
               </conditions>
             </modifier>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="8aa0-2e98-651b-fe0c" childName="Terminator Armour: Combi-weapon &amp; Chain-axe" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="parent" shared="true" traverseAssociationGroup="true" type="equalTo" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="fb5f-2c98-5167-f3e0" childName="Terminator Armour: Combi-weapon &amp; Chainfist" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="parent" shared="true" traverseAssociationGroup="true" type="equalTo" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="4fd0-eb99-4a13-5acc" childName="Terminator Armour: Combi-weapon &amp; Lightning Claw" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="parent" shared="true" traverseAssociationGroup="true" type="equalTo" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="d047-e201-3e81-ad52" childName="Terminator Armour: Combi-weapon &amp; Power Fist" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="parent" shared="true" traverseAssociationGroup="true" type="equalTo" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="8b33-525a-af70-5d24" childName="Terminator Armour: Combi-weapon &amp; Power Mace" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="parent" shared="true" traverseAssociationGroup="true" type="equalTo" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="2e83-196f-2414-ab8c" childName="Terminator Armour: Noise Marine Loadout" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="parent" shared="true" traverseAssociationGroup="true" type="equalTo" value="1"/>
+              </conditions>
+            </modifier>
           </modifiers>
         </entryLink>
       </entryLinks>
@@ -2983,6 +3013,36 @@ The launcher cannot be hit separetely but any hit which penetrates the body will
             <modifier field="hidden" type="set" value="true">
               <conditions>
                 <condition childId="365e-6c8c-140d-7c02" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="notEqualTo" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="8aa0-2e98-651b-fe0c" childName="Terminator Armour: Combi-weapon &amp; Chain-axe" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="parent" shared="true" traverseAssociationGroup="true" type="equalTo" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="fb5f-2c98-5167-f3e0" childName="Terminator Armour: Combi-weapon &amp; Chainfist" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="parent" shared="true" traverseAssociationGroup="true" type="equalTo" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="4fd0-eb99-4a13-5acc" childName="Terminator Armour: Combi-weapon &amp; Lightning Claw" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="parent" shared="true" traverseAssociationGroup="true" type="equalTo" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="d047-e201-3e81-ad52" childName="Terminator Armour: Combi-weapon &amp; Power Fist" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="parent" shared="true" traverseAssociationGroup="true" type="equalTo" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="8b33-525a-af70-5d24" childName="Terminator Armour: Combi-weapon &amp; Power Mace" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="parent" shared="true" traverseAssociationGroup="true" type="equalTo" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="2e83-196f-2414-ab8c" childName="Terminator Armour: Noise Marine Loadout" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="parent" shared="true" traverseAssociationGroup="true" type="equalTo" value="1"/>
               </conditions>
             </modifier>
           </modifiers>
