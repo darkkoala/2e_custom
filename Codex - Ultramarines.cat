@@ -163,6 +163,18 @@ If a Space Marine squad  is shaken and fails a  further Break test then it is br
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">3</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">10</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Terminator Captain" id="2dc3-d17f-62db-35ae" hidden="false" page="63" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -220,6 +232,18 @@ If a Space Marine squad  is shaken and fails a  further Break test then it is br
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">2</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Chaplain Might Hero" id="a219-5475-ffb0-5879" hidden="false" page="64" publicationId="06e5-8e36-e8c8-aec3" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -234,6 +258,18 @@ If a Space Marine squad  is shaken and fails a  further Break test then it is br
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">3</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">10</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Chaplain Champion" id="83f2-5241-8821-9221" hidden="false" page="64" publicationId="06e5-8e36-e8c8-aec3" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -248,6 +284,18 @@ If a Space Marine squad  is shaken and fails a  further Break test then it is br
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Lexicanium" id="9a8b-2770-af59-0097" hidden="false" page="64" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -839,6 +887,18 @@ Turret</characteristic>
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Company Champion" id="0678-8074-7a38-a6a2" hidden="false" page="63" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -853,6 +913,18 @@ Turret</characteristic>
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">2</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
   </sharedProfiles>
   <sharedRules>
@@ -1016,20 +1088,7 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
       </entryLinks>
       <infoLinks>
         <infoLink name="Space Marine Captain" id="f9cf-b065-2ef3-121d" hidden="false" targetId="a062-3411-7dbb-6498" type="rule"/>
-        <infoLink name="Space Marine Captain" id="202b-c22a-7fa4-a389" hidden="false" targetId="cb12-f2d1-4d04-b663" type="profile">
-          <modifiers>
-            <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
-              <conditions>
-                <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-              </conditions>
-            </modifier>
-            <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
-              <conditions>
-                <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </infoLink>
+        <infoLink name="Space Marine Captain" id="202b-c22a-7fa4-a389" hidden="false" targetId="cb12-f2d1-4d04-b663" type="profile"/>
       </infoLinks>
       <modifiers>
         <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
@@ -5506,20 +5565,7 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
       </entryLinks>
       <infoLinks>
         <infoLink name="Space Marine Lieutenant" id="e426-35a4-f0c6-df62" hidden="false" targetId="2f3d-e266-1dc9-5452" type="rule"/>
-        <infoLink name="Space Marine Lieutenant" id="5295-2390-c90f-f6b1" hidden="false" targetId="0b70-5236-2d56-a989" type="profile">
-          <modifiers>
-            <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
-              <conditions>
-                <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-              </conditions>
-            </modifier>
-            <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
-              <conditions>
-                <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </infoLink>
+        <infoLink name="Space Marine Lieutenant" id="5295-2390-c90f-f6b1" hidden="false" targetId="0b70-5236-2d56-a989" type="profile"/>
       </infoLinks>
       <modifiers>
         <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
