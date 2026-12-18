@@ -1314,7 +1314,6 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
             <constraint id="73be-293c-accb-0c42" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
         </entryLink>
-        <entryLink name="Vehicle Wargear Cards" id="838b-388a-bbb6-7fe0" collective="false" hidden="false" import="true" targetId="fcf7-39a4-11f3-7097" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="true">
