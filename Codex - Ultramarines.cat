@@ -809,7 +809,7 @@ Turret</characteristic>
         <characteristic name="T" typeId="2e7d-2383-f92f-16f9">5</characteristic>
         <characteristic name="W" typeId="ce31-f767-c572-72cc">2</characteristic>
         <characteristic name="I" typeId="a9b1-bae9-25d0-fdbf">5</characteristic>
-        <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
+        <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">2</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
     </profile>
@@ -5285,12 +5285,12 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
             <constraint id="a13e-2a5d-9e0a-8729" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Bladeguard Gravis Sergeant" id="f590-96c0-2d51-3bcb" collective="false" hidden="false" import="true" targetId="554b-8113-0085-fed4" type="selectionEntry">
+            <entryLink name="Gravis Sergeant" id="f590-96c0-2d51-3bcb" collective="false" hidden="false" import="true" targetId="554b-8113-0085-fed4" type="selectionEntry">
               <constraints>
                 <constraint id="5d19-f10b-ffef-33f1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
             </entryLink>
-            <entryLink name="Veteran Gravis Sergeant" id="80cd-9561-2909-f166" collective="false" hidden="false" import="true" targetId="8ff2-2ec9-93af-6a64" type="selectionEntry">
+            <entryLink name="Gravis Veteran Sergeant" id="80cd-9561-2909-f166" collective="false" hidden="false" import="true" targetId="8ff2-2ec9-93af-6a64" type="selectionEntry">
               <constraints>
                 <constraint id="1132-76f2-329b-716b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
