@@ -2103,7 +2103,20 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
         </entryLink>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Apothecary" id="ca69-c1eb-6cbd-f5a7" hidden="false" targetId="f627-428f-620b-4d6a" type="profile"/>
+        <infoLink name="Apothecary" id="ca69-c1eb-6cbd-f5a7" hidden="false" targetId="f627-428f-620b-4d6a" type="profile">
+          <modifiers>
+            <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+              <conditions>
+                <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+              <conditions>
+                <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </infoLink>
       </infoLinks>
       <modifiers>
         <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
@@ -2132,6 +2145,15 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
               <constraints>
                 <constraint id="f57f-a69e-1631-bd3c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
+            </entryLink>
+            <entryLink name="Gravis Armour" id="e262-3f35-7c69-b443" collective="false" hidden="false" import="true" targetId="9d03-d245-8290-b2fc" type="selectionEntry">
+              <constraints>
+                <constraint id="9e7f-69c6-2b1b-b77e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Frag Grenade" id="6269-bc96-3e33-f43b" hidden="false" targetId="122b-b17a-4e87-5994" type="profile"/>
+                <infoLink name="Bolt Pistol" id="2dde-8530-32da-c41b" hidden="false" targetId="3741-3592-b694-79b4" type="profile"/>
+              </infoLinks>
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
