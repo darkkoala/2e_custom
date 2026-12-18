@@ -4427,9 +4427,15 @@ in combination with other kinds of ammo. Discarded after use.</characteristic>
           </modifiers>
         </entryLink>
         <entryLink name="Gravis Armour" id="ecc7-8579-e13e-605e" hidden="false" import="true" targetId="9d03-d245-8290-b2fc" type="selectionEntry">
+          <constraints>
+            <constraint id="64dd-9f72-5448-1110" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="20"/>
           </costs>
+          <modifiers>
+            <modifier field="hidden" type="set" value="true"/>
+          </modifiers>
         </entryLink>
       </entryLinks>
     </selectionEntryGroup>
