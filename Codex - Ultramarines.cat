@@ -5470,6 +5470,11 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
                 <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
               </conditions>
             </modifier>
+            <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+              <conditions>
+                <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
           </modifiers>
         </infoLink>
       </infoLinks>
