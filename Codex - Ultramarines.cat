@@ -799,6 +799,20 @@ Turret</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
       </characteristics>
     </profile>
+    <profile name="Gravis Veteran Sergeants" id="a893-0516-f191-4545" hidden="false" page="65" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
+      <characteristics>
+        <characteristic name="Unit Type" typeId="49de-956f-8797-7436">Veteran Sergeant</characteristic>
+        <characteristic name="M" typeId="4934-7872-3dd7-a8b6">4</characteristic>
+        <characteristic name="WS" typeId="dc18-b600-96a9-a4a3">5</characteristic>
+        <characteristic name="BS" typeId="f859-88a3-fdd3-b298">5</characteristic>
+        <characteristic name="S" typeId="5916-04ef-0fd1-6557">4</characteristic>
+        <characteristic name="T" typeId="2e7d-2383-f92f-16f9">5</characteristic>
+        <characteristic name="W" typeId="ce31-f767-c572-72cc">2</characteristic>
+        <characteristic name="I" typeId="a9b1-bae9-25d0-fdbf">5</characteristic>
+        <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
+        <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
+      </characteristics>
+    </profile>
   </sharedProfiles>
   <sharedRules>
     <rule name="Space Marine Captain" id="a062-3411-7dbb-6498" hidden="false" page="63" publicationId="4590-6ba9-5482-a1fa">
@@ -5276,7 +5290,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
                 <constraint id="5d19-f10b-ffef-33f1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
             </entryLink>
-            <entryLink name="Veteran Sergeant" id="80cd-9561-2909-f166" collective="false" hidden="false" import="true" targetId="99e2-e911-aba3-1722" type="selectionEntry">
+            <entryLink name="Veteran Gravis Sergeant" id="80cd-9561-2909-f166" collective="false" hidden="false" import="true" targetId="8ff2-2ec9-93af-6a64" type="selectionEntry">
               <constraints>
                 <constraint id="1132-76f2-329b-716b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
@@ -5304,6 +5318,91 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
             <infoLink name="Bolt Pistol" id="7524-3616-3418-5ef1" hidden="false" targetId="3741-3592-b694-79b4" type="profile"/>
             <infoLink name="Storm Shield" id="6aa1-23ab-70c6-b33f" hidden="false" targetId="8743-1b1c-e5ba-ddfe" type="profile"/>
           </infoLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Armour" id="b37f-e409-932c-f5e3" hidden="false">
+          <constraints>
+            <constraint id="2da4-2b55-5141-27ef" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="a238-e40c-a066-61a1" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Gravis Armour" id="7240-466e-d4bb-59a1" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="bc78-403e-1d81-2809" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Bolt Pistol" id="61d2-7140-f56c-5e14" hidden="false" targetId="3741-3592-b694-79b4" type="profile"/>
+                <infoLink name="Storm Shield" id="4b44-fc56-1812-3fa1" hidden="false" targetId="8743-1b1c-e5ba-ddfe" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Veteran Gravis Sergeant" id="8ff2-2ec9-93af-6a64" collective="false" hidden="false" import="true" page="65" publicationId="4590-6ba9-5482-a1fa" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Characters" id="075a-607a-d261-ce99" hidden="false" primary="true" targetId="8be3-6d17-d7d3-faa0"/>
+        <categoryLink name="Ultramarines" id="9671-5067-b750-9fa0" hidden="false" primary="false" targetId="6186-0c50-3540-dc37"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="5"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Wargear Cards" id="30da-4030-e8b0-c0d8" collective="false" hidden="false" import="true" targetId="578d-7254-ab21-8b13" type="selectionEntryGroup">
+          <constraints>
+            <constraint id="3709-47f1-fb02-0b11" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Gravis Veteran Sergeants" id="9387-14b9-d64a-6b1e" hidden="false" targetId="a893-0516-f191-4545" type="profile"/>
+      </infoLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Weapons" id="8fe4-95f6-83f9-1581" collective="false" hidden="false" import="true">
+          <entryLinks>
+            <entryLink name="Assault Weapons" id="a27c-724e-63fd-da6d" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup">
+              <modifiers>
+                <modifier field="hidden" type="set" value="true">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition childId="18f8-d102-5ac5-4e6c" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="1"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+            </entryLink>
+            <entryLink name="Grenades" id="506a-f04c-2179-9479" collective="false" hidden="false" import="true" targetId="e531-ba57-c468-3f1f" type="selectionEntryGroup">
+              <modifiers>
+                <modifier field="hidden" type="set" value="true">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition childId="18f8-d102-5ac5-4e6c" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="1"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Armour" id="d832-d791-8e06-f57f" hidden="false">
+          <constraints>
+            <constraint id="d0e9-434d-f4fd-c142" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="47ba-b980-e7c2-5371" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Gravis Armour" id="dee9-e64e-4d27-a90c" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="f984-fefb-1b5c-f25b" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Bolt Pistol" id="ecab-0381-9692-f8da" hidden="false" targetId="3741-3592-b694-79b4" type="profile"/>
+                <infoLink name="Storm Shield" id="60ac-2c23-0620-9f5c" hidden="false" targetId="8743-1b1c-e5ba-ddfe" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
