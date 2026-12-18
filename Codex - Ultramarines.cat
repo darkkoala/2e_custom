@@ -2776,7 +2776,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
             <modifier field="43f4-7d87-21e2-f623" type="set" value="2"/>
           </modifiers>
         </entryLink>
-        <entryLink name="Assault Weapons" id="2759-f939-886e-5375" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
+        <entryLink name="Assault Weapons" id="2759-f939-886e-5375" collective="false" hidden="false" import="true" targetId="e32a-1a8b-cbdf-9571" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
@@ -5062,6 +5062,15 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
               <infoLinks>
                 <infoLink name="Storm Bolter" id="7643-2ab5-68a4-70e8" hidden="false" targetId="441c-9516-16ec-a3b5" type="profile"/>
                 <infoLink name="Power Fist" id="42ab-dca3-762a-59da" hidden="false" targetId="5e34-66fe-b6f9-a7da" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Grenade Launchers" id="bb41-fab9-5c78-8a3b" hidden="false">
+          <selectionEntries>
+            <selectionEntry name="Grenade Launchers" id="cd36-5ce2-bca6-e9ee" hidden="false" import="true" type="upgrade">
+              <infoLinks>
+                <infoLink name="Grenade Launcher w Frag &amp; Krak" id="1fab-808d-a02a-0fec" hidden="false" targetId="9a98-4cda-a041-05fe" type="profile"/>
               </infoLinks>
             </selectionEntry>
           </selectionEntries>
