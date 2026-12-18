@@ -3116,6 +3116,13 @@ The launcher cannot be hit separetely but any hit which penetrates the body will
           <constraints>
             <constraint id="fdb4-5ae8-47dd-6ce9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="365e-6c8c-140d-7c02" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="notEqualTo" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
         </entryLink>
         <entryLink name="Chaos Rewards" id="d418-8ec5-6993-d18e" collective="false" hidden="false" import="true" targetId="f130-ec76-3fd2-cfdc" type="selectionEntryGroup">
           <constraints>
