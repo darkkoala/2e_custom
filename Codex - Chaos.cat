@@ -3225,9 +3225,6 @@ The launcher cannot be hit separetely but any hit which penetrates the body will
                 <infoLink name="Frag Grenade" id="2107-34f9-dd77-851f" hidden="false" targetId="122b-b17a-4e87-5994" type="profile"/>
                 <infoLink name="Bolt Pistol" id="e51f-7790-8c0e-6991" hidden="false" targetId="3741-3592-b694-79b4" type="profile"/>
               </infoLinks>
-              <modifiers>
-                <modifier field="2b3c-98b8-49bc-d086" type="set" value="0"/>
-              </modifiers>
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
