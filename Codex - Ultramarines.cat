@@ -635,6 +635,21 @@ If a Space Marine squad  is shaken and fails a  further Break test then it is br
             <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="f5af-7608-d010-83e6" childName="Space Marine Attack Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="f5af-7608-d010-83e6" childName="Space Marine Attack Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="f5af-7608-d010-83e6" childName="Space Marine Attack Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
       </modifiers>
     </profile>
     <profile name="Space Marine Sergeant" id="f22f-ed2a-07c7-3ee1" hidden="false" page="67" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
@@ -3714,12 +3729,7 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
             <constraint id="2291-f93e-470b-65d6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
         </entryLink>
-        <entryLink name="Vehicle Wargear Cards" id="d0c1-738a-4a93-9d7d" collective="false" hidden="false" import="true" targetId="fcf7-39a4-11f3-7097" type="selectionEntryGroup"/>
       </entryLinks>
-      <infoLinks>
-        <infoLink name="Attack Bike" id="9f0c-0022-12a0-d57b" hidden="false" targetId="abe8-03b6-bb86-633b" type="profile"/>
-        <infoLink name="Space Marine Attack Bike Damage Table" id="5a09-2618-c8a4-eb46" hidden="false" targetId="8b6d-4077-d124-cbd2" type="rule"/>
-      </infoLinks>
       <modifiers>
         <modifier field="534d-ae84-5926-58ef" type="set" value="20">
           <comment>Need at least 1 Techmarine</comment>
