@@ -4426,6 +4426,11 @@ in combination with other kinds of ammo. Discarded after use.</characteristic>
             </modifier>
           </modifiers>
         </entryLink>
+        <entryLink name="Gravis Armour" id="ecc7-8579-e13e-605e" hidden="false" import="true" targetId="9d03-d245-8290-b2fc" type="selectionEntry">
+          <costs>
+            <cost name="pts" typeId="points" value="20"/>
+          </costs>
+        </entryLink>
       </entryLinks>
     </selectionEntryGroup>
     <selectionEntryGroup name="Wargear Cards (Generic)" id="b5be-2d0f-67e2-6260" collective="false" hidden="false" import="true" publicationId="06e5-8e36-e8c8-aec3">
