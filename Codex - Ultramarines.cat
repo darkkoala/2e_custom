@@ -38,6 +38,7 @@
     <entryLink name="Captain Invictus of the Ultramarines First Company" id="4590-992c-ef24-1fe7" collective="false" hidden="false" import="true" targetId="ef78-2d4e-0226-4956" type="selectionEntry"/>
     <entryLink name="Legion of the Damned" id="770b-0f6c-3fc5-36e7" collective="false" hidden="false" import="true" targetId="f319-a6b6-5a68-93de" type="selectionEntry"/>
     <entryLink name="Space Marine Combat Squad" id="cb70-5453-cea8-0d26" collective="false" hidden="false" import="true" targetId="0255-ad3f-50ec-4514" type="selectionEntry"/>
+    <entryLink name="Aggressor Squad" id="1c30-67e5-0444-7ead" collective="false" hidden="false" import="true" targetId="3a6c-a7f8-2fc0-2f8a" type="selectionEntry"/>
   </entryLinks>
   <forceEntries>
     <forceEntry name="Ultramarines" id="4e7e-9512-b2cc-1777" hidden="false">
@@ -5030,7 +5031,7 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         <categoryLink name="Ultramarines" id="a57d-71ec-664d-924e" hidden="false" primary="false" targetId="6186-0c50-3540-dc37"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="300"/>
+        <cost name="pts" typeId="points" value="180"/>
       </costs>
       <modifiers>
         <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
@@ -5040,13 +5041,13 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Gravis Marines" id="b731-d277-63fd-40b8" collective="false" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Gravis Marines" id="b731-d277-63fd-40b8" collective="false" hidden="false" import="true" sortIndex="0" type="upgrade">
           <constraints>
             <constraint id="0332-f10f-907d-7075" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="6"/>
             <constraint id="0303-2c1b-ba14-fca5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="points" value="0"/>
+            <cost name="pts" typeId="points" value="60"/>
           </costs>
           <infoLinks>
             <infoLink name="Space Marine in Gravis Armour" id="3ada-5366-b355-134e" hidden="false" targetId="34bc-d8a4-5909-9720" type="profile"/>
