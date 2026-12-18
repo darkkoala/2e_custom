@@ -40,6 +40,7 @@
     <entryLink name="Space Marine Combat Squad" id="cb70-5453-cea8-0d26" collective="false" hidden="false" import="true" targetId="0255-ad3f-50ec-4514" type="selectionEntry"/>
     <entryLink name="Aggressor Squad" id="1c30-67e5-0444-7ead" collective="false" hidden="false" import="true" targetId="3a6c-a7f8-2fc0-2f8a" type="selectionEntry"/>
     <entryLink name="Eradicator Squad" id="4354-59a2-126d-d27b" hidden="false" import="true" targetId="7685-5d7b-134e-6a5f" type="selectionEntry"/>
+    <entryLink name="Bladeguard Squad" id="b878-0ee2-177e-92aa" hidden="false" import="true" targetId="86c4-9b79-c43f-9562" type="selectionEntry"/>
   </entryLinks>
   <forceEntries>
     <forceEntry name="Ultramarines" id="4e7e-9512-b2cc-1777" hidden="false">
@@ -5186,6 +5187,76 @@ The Legion of the Damned will always ignore any Leadership test it is called upo
               </costs>
               <infoLinks>
                 <infoLink name="Multi-Melta" id="b4e6-f2bb-4cdd-3438" hidden="false" targetId="3be0-5423-a818-9fc0" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Bladeguard Squad" id="86c4-9b79-c43f-9562" collective="false" hidden="false" import="true" page="67" publicationId="4590-6ba9-5482-a1fa" type="unit">
+      <categoryLinks>
+        <categoryLink name="Squads" id="bcf8-4eaa-c398-27f5" hidden="false" primary="true" targetId="3017-162b-c153-6519"/>
+        <categoryLink name="Ultramarines" id="53af-40f1-835b-3ca9" hidden="false" primary="false" targetId="6186-0c50-3540-dc37"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Space Marine Gravis Sergeant" id="0c81-69ba-e787-af96" hidden="false" import="true" targetId="3f0f-4d66-ffa8-64b0" type="selectionEntry">
+          <constraints>
+            <constraint id="a1f7-43ea-fdcd-9930" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="d9d5-f521-f91c-a1ff" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Assault Weapons" id="35bf-9eba-4167-f4bc" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
+          <conditions>
+            <condition childId="bb80-dc7e-117d-28d5" field="forces" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <selectionEntries>
+        <selectionEntry name="Bladeguard" id="fb9c-7fef-232e-5441" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="b0d7-4c28-dd82-82b2" field="selections" scope="parent" shared="true" type="min" value="3"/>
+            <constraint id="76a7-074a-6749-73aa" field="selections" scope="parent" shared="true" type="max" value="6"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="45"/>
+          </costs>
+          <entryLinks>
+            <entryLink name="Gravis Armour" id="adef-7f12-54d9-2e3d" hidden="false" import="true" targetId="9f98-ce8f-896d-2fc5" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntry>
+        <selectionEntry name="Melta Bomb" id="d487-786d-937a-aec8" hidden="false" import="true" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="50"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Melta Bomb" id="d5ce-0158-146a-62eb" hidden="false" targetId="ef19-58bd-14d1-0540" type="profile"/>
+            <infoLink name="Melta Bomb" id="bbe8-fabd-9c69-afb3" hidden="false" targetId="27e7-ea95-f9b1-91be" type="rule"/>
+          </infoLinks>
+          <modifiers>
+            <modifier field="name" type="set" value="Melta Bombs for squad"/>
+          </modifiers>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Armour" id="050d-da70-42c2-dbb1" hidden="false">
+          <constraints>
+            <constraint id="7357-bb81-087d-ea67" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="8180-eff8-3f93-e9e9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Gravis Armour" id="7547-00a0-b5d8-56e5" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="5def-8d0d-14e0-7b12" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Bolt Pistol" id="1f6c-a132-cd28-0c7f" hidden="false" targetId="3741-3592-b694-79b4" type="profile"/>
+                <infoLink name="Storm Shield" id="42e4-80e0-825c-0393" hidden="false" targetId="8743-1b1c-e5ba-ddfe" type="profile"/>
               </infoLinks>
             </selectionEntry>
           </selectionEntries>
