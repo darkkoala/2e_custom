@@ -1189,6 +1189,20 @@ Turret</characteristic>
         </modifier>
       </modifiers>
     </profile>
+    <profile name="Space Marine Attack Biker" id="c6f2-da8a-b2ad-23ca" hidden="false" page="67" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
+      <characteristics>
+        <characteristic name="Unit Type" typeId="49de-956f-8797-7436">Space Marines</characteristic>
+        <characteristic name="M" typeId="4934-7872-3dd7-a8b6">12</characteristic>
+        <characteristic name="WS" typeId="dc18-b600-96a9-a4a3">4</characteristic>
+        <characteristic name="BS" typeId="f859-88a3-fdd3-b298">4</characteristic>
+        <characteristic name="S" typeId="5916-04ef-0fd1-6557">4</characteristic>
+        <characteristic name="T" typeId="2e7d-2383-f92f-16f9">5</characteristic>
+        <characteristic name="W" typeId="ce31-f767-c572-72cc">2</characteristic>
+        <characteristic name="I" typeId="a9b1-bae9-25d0-fdbf">4</characteristic>
+        <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
+        <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
+      </characteristics>
+    </profile>
   </sharedProfiles>
   <sharedRules>
     <rule name="Space Marine Captain" id="a062-3411-7dbb-6498" hidden="false" page="63" publicationId="4590-6ba9-5482-a1fa">
@@ -3730,6 +3744,9 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
           </constraints>
         </entryLink>
       </entryLinks>
+      <infoLinks>
+        <infoLink name="Cavalry" id="0666-dbc2-2eb7-5a1b" hidden="false" targetId="cc6d-c869-82ab-fcaa" type="rule"/>
+      </infoLinks>
       <modifiers>
         <modifier field="534d-ae84-5926-58ef" type="set" value="20">
           <comment>Need at least 1 Techmarine</comment>
@@ -3767,7 +3784,7 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
             </entryLink>
           </entryLinks>
           <infoLinks>
-            <infoLink name="Space Marine" id="bc43-5f80-7989-a69f" hidden="false" targetId="23c0-aa55-825b-534e" type="profile"/>
+            <infoLink name="Space Marine Attack Biker" id="bc43-5f80-7989-a69f" hidden="false" targetId="c6f2-da8a-b2ad-23ca" type="profile"/>
             <infoLink name="Power Armour" id="b70d-2a59-3d44-54e1" hidden="false" targetId="3f80-695d-2a45-93e8" type="profile"/>
           </infoLinks>
         </selectionEntry>
