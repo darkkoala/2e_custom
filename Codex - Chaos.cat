@@ -331,6 +331,18 @@ The model is protected by a Daemonic Aura (4+ unmodified save).</description>
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Mighty Champion" id="7376-724e-3731-751d" hidden="false" page="28" publicationId="02e1-3f69-7ae7-f5c5" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -387,6 +399,18 @@ The model is protected by a Daemonic Aura (4+ unmodified save).</description>
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Sorcerer Champion" id="8512-df3b-a439-ab5e" hidden="false" page="29" publicationId="02e1-3f69-7ae7-f5c5" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -401,6 +425,18 @@ The model is protected by a Daemonic Aura (4+ unmodified save).</description>
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Master Sorcerer" id="13d8-77b5-b32c-14bd" hidden="false" page="29" publicationId="02e1-3f69-7ae7-f5c5" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -415,6 +451,18 @@ The model is protected by a Daemonic Aura (4+ unmodified save).</description>
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">2</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Sorcerer Lord" id="b698-a2dd-a431-4666" hidden="false" page="29" publicationId="02e1-3f69-7ae7-f5c5" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -429,6 +477,18 @@ The model is protected by a Daemonic Aura (4+ unmodified save).</description>
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">3</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Chaos Space Marine Terminators" id="122c-0723-b20a-bad3" hidden="false" page="30" publicationId="02e1-3f69-7ae7-f5c5" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -987,6 +1047,18 @@ Allows the Bloodletter to Parry</characteristic>
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">3</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">10</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Chaos Marine Bike" id="0b0e-e7b2-4cf7-e87c" hidden="false" page="datafax" publicationId="02e1-3f69-7ae7-f5c5" typeId="371a-1ec9-2157-1eb6" typeName="Vehicle">
       <characteristics>
@@ -1016,6 +1088,18 @@ Allows the Bloodletter to Parry</characteristic>
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Chaos Armour" id="e387-e81c-99a3-6fe5" hidden="false" typeId="4657-2671-1065-d493" typeName="Armour">
       <characteristics>
