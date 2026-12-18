@@ -3119,7 +3119,7 @@ The launcher cannot be hit separetely but any hit which penetrates the body will
           <modifiers>
             <modifier field="hidden" type="set" value="true">
               <conditions>
-                <condition childId="b2dc-8590-0aad-3f28" childName="Chaos Terminator Armour" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="1"/>
+                <condition childId="8aa0-2e98-651b-fe0c" childName="Terminator Armour: Combi-weapon &amp; Chain-axe" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="parent" shared="true" traverseAssociationGroup="true" type="equalTo" value="1"/>
               </conditions>
             </modifier>
           </modifiers>
