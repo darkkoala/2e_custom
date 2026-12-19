@@ -520,12 +520,12 @@ If a Space Marine squad  is shaken and fails a  further Break test then it is br
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="d503-8428-85ee-d4d6" childName="Apothecary" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+            <condition childId="2e20-4cf7-6b0f-332f" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditions>
-            <condition childId="d503-8428-85ee-d4d6" childName="Apothecary" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+            <condition childId="2e20-4cf7-6b0f-332f" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
