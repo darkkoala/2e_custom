@@ -5629,13 +5629,15 @@ Have Frenzy (see Warhammer Rulebook Pg. 67), but cannot take a restraining test 
       </modifiers>
       <selectionEntries>
         <selectionEntry name="Aggressor Marines" id="9c25-49f2-9ec9-fc2d" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="c05c-124a-bb5c-81fb" field="selections" scope="parent" shared="true" type="min" value="3"/>
+            <constraint id="62de-8c6e-5931-12f7" field="selections" scope="parent" shared="true" type="max" value="6"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="60"/>
+          </costs>
           <entryLinks>
-            <entryLink name="Gravis Armour" id="712d-11a0-9bbf-d63f" hidden="false" import="true" targetId="9d03-d245-8290-b2fc" type="selectionEntry">
-              <constraints>
-                <constraint id="cea8-c318-a793-00e3" field="selections" scope="parent" shared="true" type="min" value="3"/>
-                <constraint id="a5e0-8c0e-95ad-73a8" field="selections" scope="parent" shared="true" type="max" value="6"/>
-              </constraints>
-            </entryLink>
+            <entryLink name="Gravis Armour" id="712d-11a0-9bbf-d63f" hidden="false" import="true" targetId="9d03-d245-8290-b2fc" type="selectionEntry"/>
           </entryLinks>
         </selectionEntry>
       </selectionEntries>
