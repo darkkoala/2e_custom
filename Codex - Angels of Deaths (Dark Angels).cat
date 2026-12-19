@@ -5801,7 +5801,7 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
             <cost name="pts" typeId="points" value="60"/>
           </costs>
           <entryLinks>
-            <entryLink name="Gravis Armour" id="348b-fc85-a3da-35e5" hidden="false" import="true" targetId="9d03-d245-8290-b2fc" type="selectionEntry"/>
+            <entryLink name="Gravis Armour" id="348b-fc85-a3da-35e5" hidden="false" import="true" targetId="1019-8b8e-3997-8b2a" type="selectionEntry"/>
           </entryLinks>
         </selectionEntry>
       </selectionEntries>
@@ -5854,6 +5854,31 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
       <infoLinks>
         <infoLink name="Space Marine Gravis Sergeant" id="8573-48cc-c4de-ec26" hidden="false" targetId="b0ab-df8b-8147-4527" type="profile"/>
       </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Gravis Armour" id="1019-8b8e-3997-8b2a" collective="false" hidden="false" import="true" publicationId="4590-6ba9-5482-a1fa" type="upgrade">
+      <constraints>
+        <constraint id="b407-927f-f1cb-b561" field="selections" scope="parent" shared="true" type="min" value="1"/>
+        <constraint id="7633-c298-898c-4afd" field="selections" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <profiles>
+        <profile name="Gravis Armour" id="329e-762b-0439-5a99" hidden="false" typeId="219f-0faa-a2d8-f766" typeName="Unit">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="49de-956f-8797-7436"/>
+            <characteristic name="M" typeId="4934-7872-3dd7-a8b6">4</characteristic>
+            <characteristic name="WS" typeId="dc18-b600-96a9-a4a3">4</characteristic>
+            <characteristic name="BS" typeId="f859-88a3-fdd3-b298">4</characteristic>
+            <characteristic name="S" typeId="5916-04ef-0fd1-6557">4</characteristic>
+            <characteristic name="T" typeId="2e7d-2383-f92f-16f9">5</characteristic>
+            <characteristic name="W" typeId="ce31-f767-c572-72cc">2</characteristic>
+            <characteristic name="I" typeId="a9b1-bae9-25d0-fdbf">4</characteristic>
+            <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
+            <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
