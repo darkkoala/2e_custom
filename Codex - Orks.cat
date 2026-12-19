@@ -233,26 +233,14 @@ Instead of rolling D3 for the deviation of the jump, roll an Artillery dice inst
       </characteristics>
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
-          <conditionGroups>
-            <conditionGroup type="or">
-              <conditions>
-                <condition childId="ab7a-c286-e678-932c" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-                <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-                <condition childId="9a1f-03b1-74b7-b1f7" childName="Mount on Warbikes" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-              </conditions>
-            </conditionGroup>
-          </conditionGroups>
+          <conditions>
+            <condition childId="1d87-263f-81fb-fe09" childName="Transport (Boars only for Snakebites! Paint em proper)" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
-          <conditionGroups>
-            <conditionGroup type="or">
-              <conditions>
-                <condition childId="ab7a-c286-e678-932c" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-                <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-                <condition childId="9a1f-03b1-74b7-b1f7" childName="Mount on Warbikes" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-              </conditions>
-            </conditionGroup>
-          </conditionGroups>
+          <conditions>
+            <condition childId="1d87-263f-81fb-fe09" childName="Transport (Boars only for Snakebites! Paint em proper)" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
         </modifier>
       </modifiers>
     </profile>
@@ -341,26 +329,14 @@ Instead of rolling D3 for the deviation of the jump, roll an Artillery dice inst
       </characteristics>
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
-          <conditionGroups>
-            <conditionGroup type="or">
-              <conditions>
-                <condition childId="ab7a-c286-e678-932c" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-                <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-                <condition childId="9a1f-03b1-74b7-b1f7" childName="Mount on Warbikes" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-              </conditions>
-            </conditionGroup>
-          </conditionGroups>
+          <conditions>
+            <condition childId="81fa-0278-da33-2ee3" childName="Transport (Boars only for Snakebites! Paint em proper)" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
-          <conditionGroups>
-            <conditionGroup type="or">
-              <conditions>
-                <condition childId="ab7a-c286-e678-932c" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-                <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-                <condition childId="9a1f-03b1-74b7-b1f7" childName="Mount on Warbikes" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-              </conditions>
-            </conditionGroup>
-          </conditionGroups>
+          <conditions>
+            <condition childId="81fa-0278-da33-2ee3" childName="Transport (Boars only for Snakebites! Paint em proper)" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
         </modifier>
       </modifiers>
     </profile>
