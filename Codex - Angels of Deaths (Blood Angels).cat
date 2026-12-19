@@ -6159,7 +6159,7 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
       <modifiers>
         <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
           <conditions>
-            <condition childId="bb80-dc7e-117d-28d5" field="forces" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="instanceOf" value="1"/>
+            <condition childId="1682-3edb-34f4-dc45" childName="Blood Angels - Ally List" field="forces" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="instanceOf" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
