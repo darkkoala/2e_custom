@@ -42,6 +42,7 @@
     <entryLink name="Bladeguard Squad" id="2a95-124d-0277-da7c" hidden="false" import="true" targetId="01ea-41f8-3f28-a288" type="selectionEntry"/>
     <entryLink name="Eradicator Squad" id="490d-14f4-0275-0816" hidden="false" import="true" targetId="6c7d-1707-d707-e574" type="selectionEntry"/>
     <entryLink name="Space Marine Lieutenant" id="740d-33e3-d433-a0ca" hidden="false" import="true" targetId="d13c-92c1-72c2-c622" type="selectionEntry"/>
+    <entryLink name="Company Champion" id="1537-5cf4-fb81-6b57" hidden="false" import="true" targetId="7e65-f67c-4e67-8ffc" type="selectionEntry"/>
   </entryLinks>
   <forceEntries>
     <forceEntry name="Blood Angels" id="7d80-a1b2-3878-8ea8" hidden="false">
