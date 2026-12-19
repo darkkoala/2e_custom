@@ -1287,6 +1287,15 @@ Have Frenzy (see Warhammer Rulebook Pg. 67), but cannot take a restraining test 
                 <constraint id="8232-c82f-0c41-2bc6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
             </entryLink>
+            <entryLink name="Gravis Armour" id="27e6-42e8-116f-1aa3" collective="false" hidden="false" import="true" targetId="9d03-d245-8290-b2fc" type="selectionEntry">
+              <constraints>
+                <constraint id="8757-8b2b-9971-d403" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Frag Grenade" id="1b39-e732-9fbf-2222" hidden="false" targetId="122b-b17a-4e87-5994" type="profile"/>
+                <infoLink name="Bolt Pistol" id="c64e-d3eb-a9d5-7551" hidden="false" targetId="3741-3592-b694-79b4" type="profile"/>
+              </infoLinks>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="Weapons" id="f6e3-9541-a1a1-46f2" collective="false" hidden="false" import="true">
