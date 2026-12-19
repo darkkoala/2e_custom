@@ -5880,6 +5880,191 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
         </profile>
       </profiles>
     </selectionEntry>
+    <selectionEntry name="Bladeguard Gravis Sergeant" id="a95e-c8ba-1056-e0a9" collective="false" hidden="false" import="true" page="67" publicationId="4590-6ba9-5482-a1fa" type="unit">
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Assault Weapons" id="8a51-4d23-e3c9-ab0d" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Space Marine Gravis Sergeant" id="b3c5-fd31-1a6b-039b" hidden="false" targetId="b0ab-df8b-8147-4527" type="profile"/>
+      </infoLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Weapons" id="2342-7ff8-8b5f-59ca" hidden="false">
+          <infoLinks>
+            <infoLink name="Bolt Pistol" id="c00a-0f08-7e91-1139" hidden="false" targetId="3741-3592-b694-79b4" type="profile"/>
+            <infoLink name="Storm Shield" id="d63e-0450-73a6-6bbd" hidden="false" targetId="8743-1b1c-e5ba-ddfe" type="profile"/>
+          </infoLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Armour" id="4386-04bb-963a-d5e9" hidden="false">
+          <constraints>
+            <constraint id="4abf-c689-a7c0-f0ea" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="dbc6-38b3-5fe3-5f35" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Gravis Armour" id="862c-1953-4061-6a99" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="2c67-c82b-b7d4-6932" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Bolt Pistol" id="4ce3-3914-5399-03c4" hidden="false" targetId="3741-3592-b694-79b4" type="profile"/>
+                <infoLink name="Storm Shield" id="6878-a0ab-739d-e82b" hidden="false" targetId="8743-1b1c-e5ba-ddfe" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Bladeguard Squad" id="42c8-98b6-cd45-d8de" collective="false" hidden="false" import="true" page="67" publicationId="4590-6ba9-5482-a1fa" type="unit">
+      <categoryLinks>
+        <categoryLink name="Dark Angels" id="5332-9ae0-8921-0554" hidden="false" primary="false" targetId="65bb-c554-1585-91d9"/>
+        <categoryLink name="Squads" id="28d1-5645-1cd2-02b0" hidden="false" primary="true" targetId="8887-ca93-cfef-dc21"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Assault Weapons" id="c280-7e0d-610e-a2ce" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
+        <entryLink name="Melta Bomb" id="dfef-669f-1993-13a3" hidden="false" import="true" targetId="101f-9872-9b6f-cfc7" type="selectionEntry">
+          <constraints>
+            <constraint id="9411-ae01-0584-0ed8" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="name" type="set" value="Melta Bombs for squad"/>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+      <modifiers>
+        <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
+          <conditions>
+            <condition childId="bb80-dc7e-117d-28d5" field="forces" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <selectionEntries>
+        <selectionEntry name="Bladeguard" id="4331-c57c-5a9a-afe3" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="06ce-f634-cf6d-2c62" field="selections" scope="parent" shared="true" type="min" value="3"/>
+            <constraint id="d400-32a4-cf7c-b36e" field="selections" scope="parent" shared="true" type="max" value="6"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="45"/>
+          </costs>
+          <entryLinks>
+            <entryLink name="Gravis Armour" id="6133-590e-d4cc-20ba" hidden="false" import="true" targetId="1019-8b8e-3997-8b2a" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Armour" id="4d7a-8200-e503-bafc" hidden="false">
+          <constraints>
+            <constraint id="f3e7-eb1c-6219-eeda" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="0f9b-1fdf-b2e5-3966" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Gravis Armour" id="d5e2-2c07-cea7-aef6" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="b79a-608e-7a05-95f9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Bolt Pistol" id="0531-560f-016a-ec96" hidden="false" targetId="3741-3592-b694-79b4" type="profile"/>
+                <infoLink name="Storm Shield" id="dcf6-ff2b-86d0-549c" hidden="false" targetId="8743-1b1c-e5ba-ddfe" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Sergeant Type" id="dde6-5590-5def-e394" collective="false" defaultSelectionEntryId="0102-9e46-e307-d30f" hidden="false" import="true">
+          <constraints>
+            <constraint id="d395-bc91-c001-2aa1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="8b10-1e97-2451-86a1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Space Marine Gravis Sergeant" id="760a-da6c-4b91-ad93" collective="false" hidden="false" import="true" targetId="293a-19e8-6213-e638" type="selectionEntry">
+              <constraints>
+                <constraint id="3ae1-10d7-8a09-a07a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+            <entryLink name="Veteran Gravis Sergeant" id="9558-ce70-49a8-1676" collective="false" hidden="false" import="true" targetId="58a3-870c-3059-487a" type="selectionEntry">
+              <constraints>
+                <constraint id="a320-3990-529a-82d4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="pts" typeId="points" value="5"/>
+              </costs>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Veteran Gravis Sergeant" id="58a3-870c-3059-487a" collective="false" hidden="false" import="true" page="65" publicationId="4590-6ba9-5482-a1fa" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Dark Angels" id="cf31-9593-3d9f-9893" hidden="false" primary="false" targetId="65bb-c554-1585-91d9"/>
+        <categoryLink name="Characters" id="4daf-e44f-3bda-06ba" hidden="false" primary="true" targetId="5ea0-5809-8883-b277"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="5"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Wargear Cards" id="063d-fb13-f985-d750" collective="false" hidden="false" import="true" targetId="578d-7254-ab21-8b13" type="selectionEntryGroup">
+          <constraints>
+            <constraint id="6fd6-fa48-94dc-e1c2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Gravis Veteran Sergeants" id="47f5-3aa7-b727-c90e" hidden="false" targetId="5bb3-9e68-a616-a828" type="profile"/>
+      </infoLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Weapons" id="4905-40bd-a286-fbb7" collective="false" hidden="false" import="true">
+          <entryLinks>
+            <entryLink name="Assault Weapons" id="5e99-7ee0-497f-56e3" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup">
+              <modifiers>
+                <modifier field="hidden" type="set" value="true">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition childId="18f8-d102-5ac5-4e6c" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="1"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+            </entryLink>
+            <entryLink name="Grenades" id="3728-8ea4-2a0d-366c" collective="false" hidden="false" import="true" targetId="e531-ba57-c468-3f1f" type="selectionEntryGroup">
+              <modifiers>
+                <modifier field="hidden" type="set" value="true">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition childId="18f8-d102-5ac5-4e6c" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="1"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Armour" id="9f17-9281-a756-109b" hidden="false">
+          <constraints>
+            <constraint id="c74d-ed32-1203-6a86" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="5c6b-91f5-273a-f9b8" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Gravis Armour" id="ab75-a9c6-ee97-2f68" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="70f5-b0a7-1f7f-21f7" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Bolt Pistol" id="695a-6f62-99a3-35bd" hidden="false" targetId="3741-3592-b694-79b4" type="profile"/>
+                <infoLink name="Storm Shield" id="c656-b12c-d977-ba40" hidden="false" targetId="8743-1b1c-e5ba-ddfe" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Heavy Weapons" id="b82f-8f32-5c16-a84b" collective="false" hidden="false" import="true" page="61" publicationId="4590-6ba9-5482-a1fa">
