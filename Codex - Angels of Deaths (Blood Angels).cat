@@ -38,6 +38,7 @@
     <entryLink name="Dante&apos;s Veteran Bodyguard" id="ed0c-571d-92ac-4349" collective="false" hidden="false" import="true" targetId="0342-f3dc-79fe-b8d7" type="selectionEntry"/>
     <entryLink name="Death Company" id="303e-dc6a-4c05-f8e5" collective="false" hidden="false" import="true" targetId="45e8-d425-ff64-b7a1" type="selectionEntry"/>
     <entryLink name="Space Marine Combat Squad" id="594f-ae16-11d1-841b" collective="false" hidden="false" import="true" targetId="e7a4-e33e-efca-5a63" type="selectionEntry"/>
+    <entryLink name="Space Marine Gravis Sergeant" id="5e28-652a-a3e4-cd51" hidden="false" import="true" targetId="62dc-7073-9c83-3508" type="selectionEntry"/>
   </entryLinks>
   <forceEntries>
     <forceEntry name="Blood Angels" id="7d80-a1b2-3878-8ea8" hidden="false">
@@ -1082,6 +1083,34 @@ Turret</characteristic>
         <characteristic name="I" typeId="a9b1-bae9-25d0-fdbf">4</characteristic>
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Space Marine Gravis Sergeant" id="9784-2198-7111-6fc7" hidden="false" page="67" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
+      <characteristics>
+        <characteristic name="Unit Type" typeId="49de-956f-8797-7436">Space Marines</characteristic>
+        <characteristic name="M" typeId="4934-7872-3dd7-a8b6">4</characteristic>
+        <characteristic name="WS" typeId="dc18-b600-96a9-a4a3">4</characteristic>
+        <characteristic name="BS" typeId="f859-88a3-fdd3-b298">4</characteristic>
+        <characteristic name="S" typeId="5916-04ef-0fd1-6557">4</characteristic>
+        <characteristic name="T" typeId="2e7d-2383-f92f-16f9">5</characteristic>
+        <characteristic name="W" typeId="ce31-f767-c572-72cc">2</characteristic>
+        <characteristic name="I" typeId="a9b1-bae9-25d0-fdbf">4</characteristic>
+        <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
+        <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Gravis Veteran Sergeants" id="f428-c25b-4f24-afef" hidden="false" page="65" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
+      <characteristics>
+        <characteristic name="Unit Type" typeId="49de-956f-8797-7436">Veteran Sergeant</characteristic>
+        <characteristic name="M" typeId="4934-7872-3dd7-a8b6">4</characteristic>
+        <characteristic name="WS" typeId="dc18-b600-96a9-a4a3">5</characteristic>
+        <characteristic name="BS" typeId="f859-88a3-fdd3-b298">5</characteristic>
+        <characteristic name="S" typeId="5916-04ef-0fd1-6557">4</characteristic>
+        <characteristic name="T" typeId="2e7d-2383-f92f-16f9">5</characteristic>
+        <characteristic name="W" typeId="ce31-f767-c572-72cc">2</characteristic>
+        <characteristic name="I" typeId="a9b1-bae9-25d0-fdbf">5</characteristic>
+        <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">2</characteristic>
+        <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
     </profile>
   </sharedProfiles>
@@ -5547,6 +5576,104 @@ Have Frenzy (see Warhammer Rulebook Pg. 67), but cannot take a restraining test 
           <entryLinks>
             <entryLink name="Assault Weapons" id="474c-8c80-396a-7376" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup"/>
           </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Space Marine Gravis Sergeant" id="62dc-7073-9c83-3508" collective="false" hidden="false" import="true" page="67" publicationId="4590-6ba9-5482-a1fa" type="unit">
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="Space Marine Gravis Sergeant" id="b6c8-e05d-2ba0-8430" hidden="false" targetId="9784-2198-7111-6fc7" type="profile"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Gravis Armour" id="ccc2-6da5-2166-b32f" collective="false" hidden="false" import="true" publicationId="4590-6ba9-5482-a1fa" type="upgrade">
+      <constraints>
+        <constraint id="8ecb-f1d0-641d-36b3" field="selections" scope="parent" shared="true" type="min" value="1"/>
+        <constraint id="66bc-0370-960a-5f0d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <profiles>
+        <profile name="Gravis Armour" id="853e-2997-6a3b-37d5" hidden="false" typeId="219f-0faa-a2d8-f766" typeName="Unit">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="49de-956f-8797-7436"/>
+            <characteristic name="M" typeId="4934-7872-3dd7-a8b6">4</characteristic>
+            <characteristic name="WS" typeId="dc18-b600-96a9-a4a3">4</characteristic>
+            <characteristic name="BS" typeId="f859-88a3-fdd3-b298">4</characteristic>
+            <characteristic name="S" typeId="5916-04ef-0fd1-6557">4</characteristic>
+            <characteristic name="T" typeId="2e7d-2383-f92f-16f9">5</characteristic>
+            <characteristic name="W" typeId="ce31-f767-c572-72cc">2</characteristic>
+            <characteristic name="I" typeId="a9b1-bae9-25d0-fdbf">4</characteristic>
+            <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
+            <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Aggressor Squad" id="783b-bb5e-f9da-674e" hidden="false" import="true" type="upgrade">
+      <entryLinks>
+        <entryLink name="Space Marine Gravis Sergeant" id="3c50-a403-3ebc-65a8" hidden="false" import="true" targetId="62dc-7073-9c83-3508" type="selectionEntry"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
+          <conditions>
+            <condition childId="bb80-dc7e-117d-28d5" field="forces" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <selectionEntries>
+        <selectionEntry name="Aggressor Marines" id="9c25-49f2-9ec9-fc2d" hidden="false" import="true" type="upgrade">
+          <entryLinks>
+            <entryLink name="Gravis Armour" id="712d-11a0-9bbf-d63f" hidden="false" import="true" targetId="9d03-d245-8290-b2fc" type="selectionEntry">
+              <constraints>
+                <constraint id="cea8-c318-a793-00e3" field="selections" scope="parent" shared="true" type="min" value="3"/>
+                <constraint id="a5e0-8c0e-95ad-73a8" field="selections" scope="parent" shared="true" type="max" value="6"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Armour" id="5ab2-dcf1-cd9a-13ec" hidden="false">
+          <constraints>
+            <constraint id="74ad-64e9-20c5-acd0" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="d5ca-b661-c345-e66f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Gravis Armour" id="2f7b-29c1-d9b2-d8c2" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="82a6-fc9f-ef95-11f2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Storm Bolter" id="8ef9-64ff-5940-7e52" hidden="false" targetId="441c-9516-16ec-a3b5" type="profile"/>
+                <infoLink name="Power Fist" id="f626-960e-1544-eaa3" hidden="false" targetId="5e34-66fe-b6f9-a7da" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Weapon Upgrades" id="1227-a149-57c6-be69" hidden="false">
+          <selectionEntries>
+            <selectionEntry name="Grenade Launchers w Frag &amp; Krak" id="07ce-cf16-b9a5-1a35" hidden="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="points" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Grenade Launcher" id="cc74-1269-1827-4be7" hidden="false" targetId="9a98-4cda-a041-05fe" type="profile"/>
+                <infoLink name="Frag Grenade" id="aeaa-4201-6eb6-440b" hidden="false" targetId="122b-b17a-4e87-5994" type="profile"/>
+                <infoLink name="Krak Grenade" id="30f3-ae9e-9aa3-5ac6" hidden="false" targetId="92bb-c543-83b0-5755" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Heavy Flamer" id="1e84-e839-c8c0-1163" hidden="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="points" value="14"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Heavy Flamer" id="e854-11e8-ff3c-94bd" hidden="false" targetId="68dd-58bd-b336-8e88" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
