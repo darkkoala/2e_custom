@@ -3655,7 +3655,7 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
             </entryLink>
           </entryLinks>
           <infoLinks>
-            <infoLink name="Space Marine" id="bc43-5f80-7989-a69f" hidden="false" targetId="23c0-aa55-825b-534e" type="profile"/>
+            <infoLink name="Space Marine Attack Biker" id="bc43-5f80-7989-a69f" hidden="false" targetId="8ce1-f9ee-f980-5597" type="profile"/>
             <infoLink name="Power Armour" id="b70d-2a59-3d44-54e1" hidden="false" targetId="3f80-695d-2a45-93e8" type="profile"/>
             <infoLink name="Frag Grenade" id="0eab-7dcb-f189-d392" hidden="false" targetId="122b-b17a-4e87-5994" type="profile"/>
           </infoLinks>
