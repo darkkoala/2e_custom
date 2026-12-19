@@ -44,6 +44,7 @@
       </categoryLinks>
     </entryLink>
     <entryLink name="Aggressor Squad" id="f087-58e1-8be4-42f6" hidden="false" import="true" targetId="505f-e010-7e50-9710" type="selectionEntry"/>
+    <entryLink name="Bladeguard Squad" id="1284-028f-2bb4-b24e" hidden="false" import="true" targetId="42c8-98b6-cd45-d8de" type="selectionEntry"/>
   </entryLinks>
   <forceEntries>
     <forceEntry name="Dark Angels" id="3fb4-3a79-14df-1292" hidden="false">
