@@ -5767,6 +5767,93 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
+    <selectionEntry name="Aggressor Squad" id="505f-e010-7e50-9710" collective="false" hidden="false" import="true" page="67" publicationId="4590-6ba9-5482-a1fa" type="unit">
+      <categoryLinks>
+        <categoryLink name="Dark Angels" id="c61d-45f3-774b-db43" hidden="false" primary="false" targetId="65bb-c554-1585-91d9"/>
+        <categoryLink name="Squads" id="3db5-56b3-7318-86ac" hidden="false" primary="true" targetId="8887-ca93-cfef-dc21"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Space Marine Gravis Sergeant" id="9036-687d-8fb1-9fd5" hidden="false" import="true" targetId="293a-19e8-6213-e638" type="selectionEntry">
+          <constraints>
+            <constraint id="f22a-1ea5-f32f-983c" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="e46c-513b-2485-6024" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <modifiers>
+        <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
+          <conditions>
+            <condition childId="bb80-dc7e-117d-28d5" field="forces" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <selectionEntries>
+        <selectionEntry name="Aggressor Marines" id="6624-524b-7bef-c950" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="c12f-f3f8-7ceb-702f" field="selections" scope="parent" shared="true" type="min" value="3"/>
+            <constraint id="00be-44b0-38e8-dfc9" field="selections" scope="parent" shared="true" type="max" value="6"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="60"/>
+          </costs>
+          <entryLinks>
+            <entryLink name="Gravis Armour" id="348b-fc85-a3da-35e5" hidden="false" import="true" targetId="9d03-d245-8290-b2fc" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Armour" id="7a83-989e-27a1-4788" hidden="false">
+          <constraints>
+            <constraint id="a230-2eff-0c8d-877a" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="6d77-7a7d-61d1-471a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Gravis Armour" id="e219-2fe2-c395-1260" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="ab30-e660-f678-773f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Storm Bolter" id="2b1d-b921-9017-4bc5" hidden="false" targetId="441c-9516-16ec-a3b5" type="profile"/>
+                <infoLink name="Power Fist" id="c0a7-367d-ae4f-9a43" hidden="false" targetId="5e34-66fe-b6f9-a7da" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Weapon Upgrades" id="c0c2-ee33-48b4-d3e0" hidden="false">
+          <selectionEntries>
+            <selectionEntry name="Grenade Launchers w Frag &amp; Krak" id="5c10-9be4-92c0-8b28" hidden="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="points" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Grenade Launcher" id="ce4f-4df5-f793-89de" hidden="false" targetId="9a98-4cda-a041-05fe" type="profile"/>
+                <infoLink name="Frag Grenade" id="8487-e51d-a796-d663" hidden="false" targetId="122b-b17a-4e87-5994" type="profile"/>
+                <infoLink name="Krak Grenade" id="0893-7fc7-fedd-2d0b" hidden="false" targetId="92bb-c543-83b0-5755" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Heavy Flamer" id="6cdd-8229-b7b6-94cf" hidden="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="points" value="14"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Heavy Flamer" id="0b92-e6a3-d550-ea72" hidden="false" targetId="68dd-58bd-b336-8e88" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Space Marine Gravis Sergeant" id="293a-19e8-6213-e638" collective="false" hidden="false" import="true" page="67" publicationId="4590-6ba9-5482-a1fa" type="unit">
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="Space Marine Gravis Sergeant" id="8573-48cc-c4de-ec26" hidden="false" targetId="b0ab-df8b-8147-4527" type="profile"/>
+      </infoLinks>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Heavy Weapons" id="b82f-8f32-5c16-a84b" collective="false" hidden="false" import="true" page="61" publicationId="4590-6ba9-5482-a1fa">
