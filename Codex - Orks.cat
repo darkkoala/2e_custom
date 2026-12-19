@@ -191,6 +191,30 @@ Instead of rolling D3 for the deviation of the jump, roll an Artillery dice inst
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition childId="d57b-480e-f38a-ee34" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="6bc3-7c6f-6d7e-1b8c" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition childId="d57b-480e-f38a-ee34" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="6bc3-7c6f-6d7e-1b8c" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Bigboss" id="11ea-320f-1bd8-5d77" hidden="false" page="22" publicationId="9f92-b7df-cf75-9a46" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -206,7 +230,7 @@ Instead of rolling D3 for the deviation of the jump, roll an Artillery dice inst
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
       </characteristics>
       <modifiers>
-        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12&quot;">
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
@@ -313,6 +337,30 @@ Instead of rolling D3 for the deviation of the jump, roll an Artillery dice inst
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">2</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">7</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition childId="d57b-480e-f38a-ee34" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="6bc3-7c6f-6d7e-1b8c" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition childId="d57b-480e-f38a-ee34" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="6bc3-7c6f-6d7e-1b8c" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Mekaniak" id="265b-937a-f227-3a68" hidden="false" page="24" publicationId="9f92-b7df-cf75-9a46" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -327,6 +375,30 @@ Instead of rolling D3 for the deviation of the jump, roll an Artillery dice inst
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">2</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">7</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition childId="d57b-480e-f38a-ee34" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="6bc3-7c6f-6d7e-1b8c" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition childId="d57b-480e-f38a-ee34" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="6bc3-7c6f-6d7e-1b8c" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Madboyz" id="7542-bafd-c5d3-f211" hidden="false" page="25" publicationId="9f92-b7df-cf75-9a46" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -593,6 +665,30 @@ Instead of rolling D3 for the deviation of the jump, roll an Artillery dice inst
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">7</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition childId="d57b-480e-f38a-ee34" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="6bc3-7c6f-6d7e-1b8c" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition childId="d57b-480e-f38a-ee34" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="6bc3-7c6f-6d7e-1b8c" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Goff Boyz Mob" id="ca9e-513a-e707-419d" hidden="false" page="22" publicationId="9f92-b7df-cf75-9a46" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -3355,8 +3451,7 @@ May not decrease his speed compared to a previous turn unless he takes and passe
             </entryLink>
           </entryLinks>
           <infoLinks>
-            <infoLink name="Warbike Damage Table" id="235e-8e76-d185-f28e" hidden="false" targetId="e478-9c0d-4966-b20c" type="rule"/>
-            <infoLink name="Warbike" id="8ed5-9c5b-a37c-b624" hidden="false" targetId="f64b-3e2c-4bba-7713" type="profile"/>
+            <infoLink name="Cavalry" id="5ae0-ba8c-8227-fc1d" hidden="false" targetId="cc6d-c869-82ab-fcaa" type="rule"/>
           </infoLinks>
           <modifiers>
             <modifier field="points" type="increment" value="35">
@@ -3365,270 +3460,6 @@ May not decrease his speed compared to a previous turn unless he takes and passe
               </repeats>
             </modifier>
           </modifiers>
-          <selectionEntryGroups>
-            <selectionEntryGroup name="Wargear Cards (Vehicle - Orks)" id="2375-a588-1a00-e26e" collective="false" hidden="false" import="true">
-              <selectionEntries>
-                <selectionEntry name="Moto-X" id="a2e8-12db-c702-2b83" collective="false" hidden="false" import="true" type="upgrade">
-                  <constraints>
-                    <constraint id="3772-29f0-7713-c030" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                  </constraints>
-                  <costs>
-                    <cost name="pts" typeId="points" value="10"/>
-                  </costs>
-                  <modifiers>
-                    <modifier field="3772-29f0-7713-c030" type="increment" value="1">
-                      <repeats>
-                        <repeat childId="e7a6-39e1-ebe0-f776" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5de6-27dc-90ba-f794" shared="true" value="1"/>
-                      </repeats>
-                    </modifier>
-                  </modifiers>
-                  <profiles>
-                    <profile name="Moto-X" id="e29f-4980-f0ad-5e50" hidden="false" typeId="cc8b-49d5-829c-bfaf" typeName="Wargear">
-                      <characteristics>
-                        <characteristic name="Special" typeId="f917-8cd8-7592-47dd">The Warbike can travel up to combat speed across difficult ground. In addition, the Warbike may attempt to cross linear obstacles that are no taller than the front wheel. Roll a D6, on a 4+ the obstacle is succesfully crossed, other the Warbike collides as normal</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                </selectionEntry>
-                <selectionEntry name="Skrabbla" id="aded-b78a-19ea-3168" collective="false" hidden="false" import="true" type="upgrade">
-                  <constraints>
-                    <constraint id="1112-1b0c-eec9-dd32" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                  </constraints>
-                  <costs>
-                    <cost name="pts" typeId="points" value="10"/>
-                  </costs>
-                  <modifiers>
-                    <modifier field="1112-1b0c-eec9-dd32" type="increment" value="1">
-                      <repeats>
-                        <repeat childId="e7a6-39e1-ebe0-f776" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5de6-27dc-90ba-f794" shared="true" value="1"/>
-                      </repeats>
-                    </modifier>
-                  </modifiers>
-                  <profiles>
-                    <profile name="Skrabbla" id="0026-a780-e1aa-8d40" hidden="false" typeId="cc8b-49d5-829c-bfaf" typeName="Wargear">
-                      <characteristics>
-                        <characteristic name="Special" typeId="f917-8cd8-7592-47dd">A Warbike rider with a skrabbla may add +2 to his dice rolls on the skid turn chart</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                </selectionEntry>
-                <selectionEntry name="&apos;Oooge Xhausts" id="afc6-9029-871d-8c2a" collective="false" hidden="false" import="true" type="upgrade">
-                  <constraints>
-                    <constraint id="f486-bc2e-2553-c358" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                  </constraints>
-                  <costs>
-                    <cost name="pts" typeId="points" value="5"/>
-                  </costs>
-                  <modifiers>
-                    <modifier field="f486-bc2e-2553-c358" type="increment" value="1">
-                      <repeats>
-                        <repeat childId="e7a6-39e1-ebe0-f776" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5de6-27dc-90ba-f794" shared="true" value="1"/>
-                      </repeats>
-                    </modifier>
-                  </modifiers>
-                  <profiles>
-                    <profile name="&apos;Oooge Xhausts" id="e3f2-634f-22ce-dcf6" hidden="false" typeId="cc8b-49d5-829c-bfaf" typeName="Wargear">
-                      <characteristics>
-                        <characteristic name="Special" typeId="f917-8cd8-7592-47dd">Any enemy units on Overwatch that are within 12&quot; of the Warbike must pass a Leadership test or lose Overwatch, just as if they had been shot at</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                </selectionEntry>
-                <selectionEntry name="Squigg Fuel Injector" id="f8c1-9d66-1872-5d62" collective="false" hidden="false" import="true" type="upgrade">
-                  <constraints>
-                    <constraint id="4f5c-dc01-fe1e-d606" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                  </constraints>
-                  <costs>
-                    <cost name="pts" typeId="points" value="10"/>
-                  </costs>
-                  <modifiers>
-                    <modifier field="hidden" type="set" value="true">
-                      <conditionGroups>
-                        <conditionGroup type="and">
-                          <conditions>
-                            <condition childId="e0a6-b80b-81e8-bd34" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="instanceOf" value="0"/>
-                          </conditions>
-                        </conditionGroup>
-                      </conditionGroups>
-                    </modifier>
-                    <modifier field="4f5c-dc01-fe1e-d606" type="increment" value="1">
-                      <repeats>
-                        <repeat childId="e7a6-39e1-ebe0-f776" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5de6-27dc-90ba-f794" shared="true" value="1"/>
-                      </repeats>
-                    </modifier>
-                  </modifiers>
-                  <profiles>
-                    <profile name="Squigg Fuel Injector" id="e3b1-fb20-9918-09f4" hidden="false" typeId="cc8b-49d5-829c-bfaf" typeName="Wargear">
-                      <characteristics>
-                        <characteristic name="Special" typeId="f917-8cd8-7592-47dd">May be used at the end of the vehicle&apos;s movement phase, and makes it move forward another 3D6&quot; in a straight line immediately. If the roll for the distance is 15 or more the vehicle starts to rattle apart - move the vehicle, then roll a D6 on the hull damage table</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                </selectionEntry>
-                <selectionEntry name="Kustom Force Field" id="1079-6677-53cf-863f" collective="false" hidden="false" import="true" type="upgrade">
-                  <constraints>
-                    <constraint id="71f2-971c-cedb-3367" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                  </constraints>
-                  <costs>
-                    <cost name="pts" typeId="points" value="20"/>
-                  </costs>
-                  <modifiers>
-                    <modifier field="71f2-971c-cedb-3367" type="increment" value="1">
-                      <repeats>
-                        <repeat childId="e7a6-39e1-ebe0-f776" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5de6-27dc-90ba-f794" shared="true" value="1"/>
-                      </repeats>
-                    </modifier>
-                  </modifiers>
-                  <profiles>
-                    <profile name="Kustom Force Field" id="761b-5964-85b2-81d7" hidden="false" typeId="cc8b-49d5-829c-bfaf" typeName="Wargear">
-                      <characteristics>
-                        <characteristic name="Special" typeId="f917-8cd8-7592-47dd">Whenever the vehicle is hit, roll a D6 and deduct the result from the Strength of the incoming shot. On a result of a 6, the hit is stopped completely but the Force Field is burned out and destroyed, inflicting a S4 hit on a randomly-selected crewman</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                </selectionEntry>
-              </selectionEntries>
-            </selectionEntryGroup>
-            <selectionEntryGroup name="Wargear Cards (Vehicle - Generic)" id="e80a-3af9-a627-e0bf" collective="false" hidden="false" import="true">
-              <entryLinks>
-                <entryLink name="Ablative Armour" id="7697-1abf-b2b9-9961" collective="false" hidden="false" import="true" targetId="26e2-4a44-2602-a3fd" type="selectionEntry">
-                  <constraints>
-                    <constraint id="7370-5319-5ea7-b0d4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                  </constraints>
-                  <costs>
-                    <cost name="pts" typeId="points" value="15"/>
-                  </costs>
-                  <modifiers>
-                    <modifier field="7370-5319-5ea7-b0d4" type="increment" value="1">
-                      <repeats>
-                        <repeat childId="e7a6-39e1-ebe0-f776" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5de6-27dc-90ba-f794" shared="true" value="1"/>
-                      </repeats>
-                    </modifier>
-                  </modifiers>
-                </entryLink>
-                <entryLink name="Supercharged Engine" id="cfdd-47ed-3457-bab8" collective="false" hidden="false" import="true" targetId="4635-9876-cb56-4aab" type="selectionEntry">
-                  <constraints>
-                    <constraint id="125e-8f73-02aa-4b7b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                  </constraints>
-                  <costs>
-                    <cost name="pts" typeId="points" value="5"/>
-                  </costs>
-                  <modifiers>
-                    <modifier field="125e-8f73-02aa-4b7b" type="increment" value="1">
-                      <repeats>
-                        <repeat childId="e7a6-39e1-ebe0-f776" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5de6-27dc-90ba-f794" shared="true" value="1"/>
-                      </repeats>
-                    </modifier>
-                  </modifiers>
-                </entryLink>
-                <entryLink name="Auto-Launcher" id="b68d-1c8b-2745-9383" collective="false" hidden="false" import="true" targetId="222b-075f-d34c-7093" type="selectionEntry">
-                  <constraints>
-                    <constraint id="8ae1-fb2e-fb71-77ee" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                  </constraints>
-                  <costs>
-                    <cost name="pts" typeId="points" value="5"/>
-                  </costs>
-                  <modifiers>
-                    <modifier field="8ae1-fb2e-fb71-77ee" type="increment" value="1">
-                      <repeats>
-                        <repeat childId="e7a6-39e1-ebe0-f776" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5de6-27dc-90ba-f794" shared="true" value="1"/>
-                      </repeats>
-                    </modifier>
-                  </modifiers>
-                </entryLink>
-                <entryLink name="Ceramite Armour" id="b901-9a63-f4cf-d329" collective="false" hidden="false" import="true" targetId="f74f-9e64-38c1-9503" type="selectionEntry">
-                  <constraints>
-                    <constraint id="cec1-d8b9-ad8b-6834" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                  </constraints>
-                  <costs>
-                    <cost name="pts" typeId="points" value="50"/>
-                  </costs>
-                  <modifiers>
-                    <modifier field="cec1-d8b9-ad8b-6834" type="increment" value="1">
-                      <repeats>
-                        <repeat childId="e7a6-39e1-ebe0-f776" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5de6-27dc-90ba-f794" shared="true" value="1"/>
-                      </repeats>
-                    </modifier>
-                  </modifiers>
-                </entryLink>
-                <entryLink name="Electro-Hull" id="b8ee-36c3-3b2c-0efb" collective="false" hidden="false" import="true" targetId="f927-24ed-15ca-0c96" type="selectionEntry">
-                  <constraints>
-                    <constraint id="96d3-000d-1744-9aea" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                  </constraints>
-                  <costs>
-                    <cost name="pts" typeId="points" value="10"/>
-                  </costs>
-                  <modifiers>
-                    <modifier field="96d3-000d-1744-9aea" type="increment" value="1">
-                      <repeats>
-                        <repeat childId="e7a6-39e1-ebe0-f776" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5de6-27dc-90ba-f794" shared="true" value="1"/>
-                      </repeats>
-                    </modifier>
-                  </modifiers>
-                </entryLink>
-                <entryLink name="Null-Shield" id="9d30-1cba-9a4e-f682" collective="false" hidden="false" import="true" targetId="47cb-e484-5d6a-3911" type="selectionEntry">
-                  <constraints>
-                    <constraint id="29c6-05b1-5317-9148" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                  </constraints>
-                  <costs>
-                    <cost name="pts" typeId="points" value="35"/>
-                  </costs>
-                  <modifiers>
-                    <modifier field="29c6-05b1-5317-9148" type="increment" value="1">
-                      <repeats>
-                        <repeat childId="e7a6-39e1-ebe0-f776" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5de6-27dc-90ba-f794" shared="true" value="1"/>
-                      </repeats>
-                    </modifier>
-                  </modifiers>
-                </entryLink>
-                <entryLink name="Reinforced Armour" id="bbb5-da47-9c72-d066" collective="false" hidden="false" import="true" targetId="fa44-ccaf-6c06-bed4" type="selectionEntry">
-                  <constraints>
-                    <constraint id="5476-ed2b-86c2-b6cb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                  </constraints>
-                  <costs>
-                    <cost name="pts" typeId="points" value="10"/>
-                  </costs>
-                  <modifiers>
-                    <modifier field="5476-ed2b-86c2-b6cb" type="increment" value="1">
-                      <repeats>
-                        <repeat childId="e7a6-39e1-ebe0-f776" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5de6-27dc-90ba-f794" shared="true" value="1"/>
-                      </repeats>
-                    </modifier>
-                  </modifiers>
-                </entryLink>
-                <entryLink name="Searchlight" id="63f4-9598-e529-7ad5" collective="false" hidden="false" import="true" targetId="64e7-1568-72da-bd59" type="selectionEntry">
-                  <constraints>
-                    <constraint id="a044-06be-843c-e950" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                  </constraints>
-                  <costs>
-                    <cost name="pts" typeId="points" value="5"/>
-                  </costs>
-                  <modifiers>
-                    <modifier field="a044-06be-843c-e950" type="increment" value="1">
-                      <repeats>
-                        <repeat childId="e7a6-39e1-ebe0-f776" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5de6-27dc-90ba-f794" shared="true" value="1"/>
-                      </repeats>
-                    </modifier>
-                  </modifiers>
-                </entryLink>
-                <entryLink name="Vortex Detonator" id="2275-aabf-7971-06c2" collective="false" hidden="false" import="true" targetId="2976-4443-5709-a1a6" type="selectionEntry">
-                  <constraints>
-                    <constraint id="5f09-db03-7e03-cb2d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
-                  </constraints>
-                  <costs>
-                    <cost name="pts" typeId="points" value="50"/>
-                  </costs>
-                  <modifiers>
-                    <modifier field="5f09-db03-7e03-cb2d" type="increment" value="1">
-                      <repeats>
-                        <repeat childId="e7a6-39e1-ebe0-f776" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="5de6-27dc-90ba-f794" shared="true" value="1"/>
-                      </repeats>
-                    </modifier>
-                  </modifiers>
-                </entryLink>
-              </entryLinks>
-            </selectionEntryGroup>
-          </selectionEntryGroups>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
