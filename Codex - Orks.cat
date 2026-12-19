@@ -210,9 +210,9 @@ Instead of rolling D3 for the deviation of the jump, roll an Artillery dice inst
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
-                <condition childId="d57b-480e-f38a-ee34" childName="Ork Nobz Bike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
-                <condition childId="6bc3-7c6f-6d7e-1b8c" childName="Ork Nobz Bike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
-                <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="d57b-480e-f38a-ee34" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="6bc3-7c6f-6d7e-1b8c" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -221,9 +221,9 @@ Instead of rolling D3 for the deviation of the jump, roll an Artillery dice inst
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
-                <condition childId="d57b-480e-f38a-ee34" childName="Ork Nobz Bike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
-                <condition childId="6bc3-7c6f-6d7e-1b8c" childName="Ork Nobz Bike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
-                <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="d57b-480e-f38a-ee34" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="6bc3-7c6f-6d7e-1b8c" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
