@@ -1404,7 +1404,8 @@ Have Frenzy (see Warhammer Rulebook Pg. 67), but cannot take a restraining test 
         </entryLink>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Cavalry" id="2f4e-531e-b906-6f46" hidden="false" targetId="cc6d-c869-82ab-fcaa" type="rule"/>
+        <infoLink name="Space Marine Bike Damage Table" id="46a1-9964-8507-f1e8" hidden="false" targetId="94d9-fb22-095a-edae" type="rule"/>
+        <infoLink name="Space Marine Bike" id="cafb-2a7b-f240-9df0" hidden="false" targetId="1c64-2eb5-83c1-06f7" type="profile"/>
       </infoLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="true">
@@ -3584,11 +3585,9 @@ Have Frenzy (see Warhammer Rulebook Pg. 67), but cannot take a restraining test 
             <constraint id="2291-f93e-470b-65d6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
         </entryLink>
-        <entryLink name="Vehicle Wargear Cards" id="78cc-c91a-d70a-7e77" collective="false" hidden="false" import="true" targetId="ce49-153f-9d61-e31a" type="selectionEntryGroup"/>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Attack Bike" id="9f0c-0022-12a0-d57b" hidden="false" targetId="abe8-03b6-bb86-633b" type="profile"/>
-        <infoLink name="Space Marine Attack Bike Damage Table" id="5a09-2618-c8a4-eb46" hidden="false" targetId="8b6d-4077-d124-cbd2" type="rule"/>
+        <infoLink name="Cavalry" id="5a09-2618-c8a4-eb46" hidden="false" targetId="cc6d-c869-82ab-fcaa" type="rule"/>
       </infoLinks>
       <modifiers>
         <modifier field="534d-ae84-5926-58ef" type="set" value="20">
@@ -3627,7 +3626,7 @@ Have Frenzy (see Warhammer Rulebook Pg. 67), but cannot take a restraining test 
             </entryLink>
           </entryLinks>
           <infoLinks>
-            <infoLink name="Space Marine" id="bc43-5f80-7989-a69f" hidden="false" targetId="23c0-aa55-825b-534e" type="profile"/>
+            <infoLink name="Space Marine Attack Biker" id="bc43-5f80-7989-a69f" hidden="false" targetId="321d-3e47-1545-a207" type="profile"/>
             <infoLink name="Power Armour" id="b70d-2a59-3d44-54e1" hidden="false" targetId="3f80-695d-2a45-93e8" type="profile"/>
           </infoLinks>
         </selectionEntry>
