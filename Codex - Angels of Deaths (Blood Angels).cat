@@ -41,6 +41,7 @@
     <entryLink name="Aggressor Squad" id="8792-72b4-c23d-ab75" hidden="false" import="true" targetId="783b-bb5e-f9da-674e" type="selectionEntry"/>
     <entryLink name="Bladeguard Squad" id="2a95-124d-0277-da7c" hidden="false" import="true" targetId="01ea-41f8-3f28-a288" type="selectionEntry"/>
     <entryLink name="Eradicator Squad" id="490d-14f4-0275-0816" hidden="false" import="true" targetId="6c7d-1707-d707-e574" type="selectionEntry"/>
+    <entryLink name="Space Marine Lieutenant" id="740d-33e3-d433-a0ca" hidden="false" import="true" targetId="d13c-92c1-72c2-c622" type="selectionEntry"/>
   </entryLinks>
   <forceEntries>
     <forceEntry name="Blood Angels" id="7d80-a1b2-3878-8ea8" hidden="false">
@@ -1115,6 +1116,78 @@ Turret</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
     </profile>
+    <profile name="Space Marine Lieutenant" id="534b-39ec-fcc7-e425" hidden="false" page="63" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
+      <characteristics>
+        <characteristic name="Unit Type" typeId="49de-956f-8797-7436">Lieutenant</characteristic>
+        <characteristic name="M" typeId="4934-7872-3dd7-a8b6">4</characteristic>
+        <characteristic name="WS" typeId="dc18-b600-96a9-a4a3">6</characteristic>
+        <characteristic name="BS" typeId="f859-88a3-fdd3-b298">6</characteristic>
+        <characteristic name="S" typeId="5916-04ef-0fd1-6557">5</characteristic>
+        <characteristic name="T" typeId="2e7d-2383-f92f-16f9">5</characteristic>
+        <characteristic name="W" typeId="ce31-f767-c572-72cc">2</characteristic>
+        <characteristic name="I" typeId="a9b1-bae9-25d0-fdbf">5</characteristic>
+        <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
+        <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
+      </characteristics>
+      <modifiers>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </profile>
+    <profile name="Company Champion" id="2f42-38b3-df47-be18" hidden="false" page="63" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
+      <characteristics>
+        <characteristic name="Unit Type" typeId="49de-956f-8797-7436">Champion</characteristic>
+        <characteristic name="M" typeId="4934-7872-3dd7-a8b6">4</characteristic>
+        <characteristic name="WS" typeId="dc18-b600-96a9-a4a3">6</characteristic>
+        <characteristic name="BS" typeId="f859-88a3-fdd3-b298">6</characteristic>
+        <characteristic name="S" typeId="5916-04ef-0fd1-6557">5</characteristic>
+        <characteristic name="T" typeId="2e7d-2383-f92f-16f9">5</characteristic>
+        <characteristic name="W" typeId="ce31-f767-c572-72cc">2</characteristic>
+        <characteristic name="I" typeId="a9b1-bae9-25d0-fdbf">6</characteristic>
+        <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">2</characteristic>
+        <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
+      </characteristics>
+      <modifiers>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </profile>
   </sharedProfiles>
   <sharedRules>
     <rule name="Space Marine Captain" id="a062-3411-7dbb-6498" hidden="false" page="63" publicationId="4590-6ba9-5482-a1fa">
@@ -1263,6 +1336,12 @@ Other than Frenzy, immune to any psychology rules.
 Automatically pass any Leadership test they are required to make. 
 
 Have Frenzy (see Warhammer Rulebook Pg. 67), but cannot take a restraining test to avoid it (therefor must always try and charge the enemy if possible).</description>
+    </rule>
+    <rule name="Space Marine Lieutenant" id="fa88-9077-00b5-84aa" hidden="false" page="63" publicationId="4590-6ba9-5482-a1fa">
+      <description>The Space Marine Lieutenant may be your army commander.
+Note that the army may include both a Terminator Captain and a Space Marine Captain as well as a Lieutenant, in which case you must nominate on of the Captains to command the army.
+
+If the Lieutenant is taken as the army commander then any Space Marine units within 12&quot; of him may use his Leadership when they take a Leadership test.</description>
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
@@ -5940,6 +6019,117 @@ Have Frenzy (see Warhammer Rulebook Pg. 67), but cannot take a restraining test 
               </infoLinks>
             </selectionEntry>
           </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Space Marine Lieutenant" id="d13c-92c1-72c2-c622" collective="false" hidden="false" import="true" page="63" publicationId="4590-6ba9-5482-a1fa" type="unit">
+      <categoryLinks>
+        <categoryLink name="Blood Angels" id="8808-0c13-f208-bfd3" hidden="false" primary="false" targetId="9fec-6f81-5e76-3592"/>
+        <categoryLink name="Squads" id="5a79-a43f-2d65-da6b" hidden="false" primary="true" targetId="ea97-27b5-39c7-4630"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="6f8e-2c64-b460-b66e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="2"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="50"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Space Marine Bike" id="096b-d20c-1fe2-bfec" collective="false" hidden="false" import="true" targetId="1b22-fc76-8ed0-5765" type="selectionEntry"/>
+        <entryLink name="Army Commander" id="25aa-2b39-6278-8ff4" collective="false" hidden="false" import="true" targetId="4a27-f4c3-792f-0d8a" type="selectionEntry"/>
+        <entryLink name="Wargear Cards" id="af52-5262-9065-31b6" collective="false" hidden="false" import="true" targetId="578d-7254-ab21-8b13" type="selectionEntryGroup">
+          <constraints>
+            <constraint id="95b3-a49e-9af6-19af" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="3"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Space Marine Lieutenant" id="6e86-d6f4-0e12-f0f1" hidden="false" targetId="fa88-9077-00b5-84aa" type="rule"/>
+        <infoLink name="Space Marine Lieutenant" id="045f-3b50-bf56-7e84" hidden="false" targetId="534b-39ec-fcc7-e425" type="profile"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
+          <conditions>
+            <condition childId="1682-3edb-34f4-dc45" childName="Blood Angels - Ally List" field="forces" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Armour" id="2c7d-48c9-03d8-ae92" collective="false" defaultSelectionEntryId="dbad-f8f5-3675-e380" hidden="false" import="true">
+          <constraints>
+            <constraint id="d493-bed6-f2b7-ce21" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="1a98-7f86-c9fe-f36b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Power Armour" id="aa36-ea08-c23c-1ffc" collective="false" hidden="false" import="true" targetId="ccac-ef01-d557-349f" type="selectionEntry">
+              <constraints>
+                <constraint id="fcb3-ee3c-11e3-ec27" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Frag Grenade" id="4fce-488c-e2f7-7723" hidden="false" targetId="122b-b17a-4e87-5994" type="profile"/>
+                <infoLink name="Bolt Pistol" id="2fd0-971e-3504-6905" hidden="false" targetId="3741-3592-b694-79b4" type="profile"/>
+              </infoLinks>
+            </entryLink>
+            <entryLink name="Terminator Loadouts" id="515c-4ec9-8882-5ef3" collective="false" hidden="false" import="true" targetId="18f8-d102-5ac5-4e6c" type="selectionEntryGroup">
+              <constraints>
+                <constraint id="e813-6688-62c4-2556" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+            <entryLink name="Gravis Armour" id="b394-6e6e-5a32-fdaf" collective="false" hidden="false" import="true" targetId="9d03-d245-8290-b2fc" type="selectionEntry">
+              <constraints>
+                <constraint id="b429-28a9-1b7f-9669" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Frag Grenade" id="69b5-1f7e-c168-c0cc" hidden="false" targetId="122b-b17a-4e87-5994" type="profile"/>
+                <infoLink name="Bolt Pistol" id="db58-d385-5773-62d3" hidden="false" targetId="3741-3592-b694-79b4" type="profile"/>
+              </infoLinks>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Weapons" id="617d-bb04-b31e-fe71" collective="false" hidden="false" import="true">
+          <entryLinks>
+            <entryLink name="Assault Weapons" id="1521-b582-4423-bf08" collective="false" hidden="false" import="true" targetId="cd0a-6a8d-1f46-a6db" type="selectionEntryGroup">
+              <modifiers>
+                <modifier field="hidden" type="set" value="true">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition childId="18f8-d102-5ac5-4e6c" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="1"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+            </entryLink>
+            <entryLink name="Special Weapons" id="426f-5d34-1e21-8513" collective="false" hidden="false" import="true" targetId="717e-c382-eaca-bd29" type="selectionEntryGroup">
+              <constraints>
+                <constraint id="d278-1caa-3be1-6ddd" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition childId="18f8-d102-5ac5-4e6c" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="1"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+            </entryLink>
+            <entryLink name="Grenades" id="260d-20ff-e7fa-d840" collective="false" hidden="false" import="true" targetId="e531-ba57-c468-3f1f" type="selectionEntryGroup">
+              <modifiers>
+                <modifier field="hidden" type="set" value="true">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition childId="18f8-d102-5ac5-4e6c" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="1"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+            </entryLink>
+          </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
