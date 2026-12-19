@@ -621,7 +621,6 @@ If a Space Marine squad  is shaken and fails a  further Break test then it is br
             <conditionGroup type="or">
               <conditions>
                 <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
-                <condition childId="f5af-7608-d010-83e6" childName="Space Marine Attack Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -641,15 +640,9 @@ If a Space Marine squad  is shaken and fails a  further Break test then it is br
             <conditionGroup type="or">
               <conditions>
                 <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
-                <condition childId="f5af-7608-d010-83e6" childName="Space Marine Attack Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
-        </modifier>
-        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
-          <conditions>
-            <condition childId="f5af-7608-d010-83e6" childName="Space Marine Attack Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
-          </conditions>
         </modifier>
       </modifiers>
     </profile>
