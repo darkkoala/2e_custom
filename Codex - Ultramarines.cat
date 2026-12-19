@@ -42,6 +42,7 @@
     <entryLink name="Eradicator Squad" id="4354-59a2-126d-d27b" hidden="false" import="true" targetId="7685-5d7b-134e-6a5f" type="selectionEntry"/>
     <entryLink name="Bladeguard Squad" id="b878-0ee2-177e-92aa" hidden="false" import="true" targetId="86c4-9b79-c43f-9562" type="selectionEntry"/>
     <entryLink name="Space Marine Lieutenant" id="e992-1d82-cd9e-53d3" hidden="false" import="true" targetId="01bf-2dbd-ab88-8c2b" type="selectionEntry"/>
+    <entryLink name="Chaplain Champion" id="0c7e-4c69-869e-d344" hidden="false" import="true" targetId="22ed-c8f0-09ea-f115" type="selectionEntry"/>
   </entryLinks>
   <forceEntries>
     <forceEntry name="Ultramarines" id="4e7e-9512-b2cc-1777" hidden="false">
