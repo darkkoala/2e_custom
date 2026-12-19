@@ -1404,8 +1404,7 @@ Have Frenzy (see Warhammer Rulebook Pg. 67), but cannot take a restraining test 
         </entryLink>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Space Marine Bike Damage Table" id="46a1-9964-8507-f1e8" hidden="false" targetId="94d9-fb22-095a-edae" type="rule"/>
-        <infoLink name="Space Marine Bike" id="cafb-2a7b-f240-9df0" hidden="false" targetId="1c64-2eb5-83c1-06f7" type="profile"/>
+        <infoLink name="Cavalry" id="ad9f-76da-7a97-bc22" hidden="false" targetId="cc6d-c869-82ab-fcaa" type="rule"/>
       </infoLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="true">
