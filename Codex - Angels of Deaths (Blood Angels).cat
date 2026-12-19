@@ -1403,6 +1403,9 @@ Have Frenzy (see Warhammer Rulebook Pg. 67), but cannot take a restraining test 
           </constraints>
         </entryLink>
       </entryLinks>
+      <infoLinks>
+        <infoLink name="Cavalry" id="2f4e-531e-b906-6f46" hidden="false" targetId="cc6d-c869-82ab-fcaa" type="rule"/>
+      </infoLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="true">
           <conditionGroups>
