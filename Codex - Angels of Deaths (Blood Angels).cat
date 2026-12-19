@@ -5618,7 +5618,12 @@ Have Frenzy (see Warhammer Rulebook Pg. 67), but cannot take a restraining test 
         <categoryLink name="Squads" id="aef8-f649-54d4-cc17" hidden="false" primary="true" targetId="ea97-27b5-39c7-4630"/>
       </categoryLinks>
       <entryLinks>
-        <entryLink name="Space Marine Gravis Sergeant" id="3c50-a403-3ebc-65a8" hidden="false" import="true" targetId="62dc-7073-9c83-3508" type="selectionEntry"/>
+        <entryLink name="Space Marine Gravis Sergeant" id="3c50-a403-3ebc-65a8" hidden="false" import="true" targetId="62dc-7073-9c83-3508" type="selectionEntry">
+          <constraints>
+            <constraint id="535b-34c3-be1b-27c6" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="f612-6d36-3fd7-9f30" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
       </entryLinks>
       <modifiers>
         <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
