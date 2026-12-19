@@ -236,7 +236,7 @@ Instead of rolling D3 for the deviation of the jump, roll an Artillery dice inst
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
-                <condition childId="6a29-ba6a-ff9e-0291" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="ab7a-c286-e678-932c" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
                 <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
                 <condition childId="9a1f-03b1-74b7-b1f7" childName="Mount on Warbikes" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
               </conditions>
@@ -247,7 +247,7 @@ Instead of rolling D3 for the deviation of the jump, roll an Artillery dice inst
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
-                <condition childId="6a29-ba6a-ff9e-0291" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="ab7a-c286-e678-932c" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
                 <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
                 <condition childId="9a1f-03b1-74b7-b1f7" childName="Mount on Warbikes" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
               </conditions>
@@ -344,7 +344,7 @@ Instead of rolling D3 for the deviation of the jump, roll an Artillery dice inst
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
-                <condition childId="6a29-ba6a-ff9e-0291" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="ab7a-c286-e678-932c" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
                 <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
                 <condition childId="9a1f-03b1-74b7-b1f7" childName="Mount on Warbikes" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
               </conditions>
@@ -355,7 +355,7 @@ Instead of rolling D3 for the deviation of the jump, roll an Artillery dice inst
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
-                <condition childId="6a29-ba6a-ff9e-0291" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+                <condition childId="ab7a-c286-e678-932c" childName="Ork Nobz Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
                 <condition childId="d385-2937-ee02-d947" childName="Ork Warbike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
                 <condition childId="9a1f-03b1-74b7-b1f7" childName="Mount on Warbikes" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
               </conditions>
