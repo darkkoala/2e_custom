@@ -38,7 +38,7 @@
     <entryLink name="Dante&apos;s Veteran Bodyguard" id="ed0c-571d-92ac-4349" collective="false" hidden="false" import="true" targetId="0342-f3dc-79fe-b8d7" type="selectionEntry"/>
     <entryLink name="Death Company" id="303e-dc6a-4c05-f8e5" collective="false" hidden="false" import="true" targetId="45e8-d425-ff64-b7a1" type="selectionEntry"/>
     <entryLink name="Space Marine Combat Squad" id="594f-ae16-11d1-841b" collective="false" hidden="false" import="true" targetId="e7a4-e33e-efca-5a63" type="selectionEntry"/>
-    <entryLink name="Space Marine Gravis Sergeant" id="5e28-652a-a3e4-cd51" hidden="false" import="true" targetId="62dc-7073-9c83-3508" type="selectionEntry"/>
+    <entryLink name="Aggressor Squad" id="8792-72b4-c23d-ab75" hidden="false" import="true" targetId="783b-bb5e-f9da-674e" type="selectionEntry"/>
   </entryLinks>
   <forceEntries>
     <forceEntry name="Blood Angels" id="7d80-a1b2-3878-8ea8" hidden="false">
