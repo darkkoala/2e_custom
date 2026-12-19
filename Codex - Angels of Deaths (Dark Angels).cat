@@ -2512,6 +2512,15 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
                 <constraint id="f57f-a69e-1631-bd3c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
             </entryLink>
+            <entryLink name="Gravis Armour" id="6672-99c1-a350-984a" collective="false" hidden="false" import="true" targetId="9d03-d245-8290-b2fc" type="selectionEntry">
+              <constraints>
+                <constraint id="823c-97c9-1eb3-a658" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Frag Grenade" id="9bf5-ee0d-4b95-56de" hidden="false" targetId="122b-b17a-4e87-5994" type="profile"/>
+                <infoLink name="Bolt Pistol" id="41b1-357b-ea35-d86f" hidden="false" targetId="3741-3592-b694-79b4" type="profile"/>
+              </infoLinks>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="Weapons" id="4310-80cf-dbf3-fd59" collective="false" hidden="false" import="true">
