@@ -5613,6 +5613,10 @@ Have Frenzy (see Warhammer Rulebook Pg. 67), but cannot take a restraining test 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Aggressor Squad" id="783b-bb5e-f9da-674e" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Squads" id="7fbc-7cba-135e-4021" hidden="false" primary="true" targetId="ea97-27b5-39c7-4630"/>
+        <categoryLink name="Blood Angels" id="f79a-48df-1042-e379" hidden="false" primary="false" targetId="9fec-6f81-5e76-3592"/>
+      </categoryLinks>
       <entryLinks>
         <entryLink name="Space Marine Gravis Sergeant" id="3c50-a403-3ebc-65a8" hidden="false" import="true" targetId="62dc-7073-9c83-3508" type="selectionEntry"/>
       </entryLinks>
