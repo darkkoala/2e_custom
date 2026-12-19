@@ -45,6 +45,7 @@
     </entryLink>
     <entryLink name="Aggressor Squad" id="f087-58e1-8be4-42f6" hidden="false" import="true" targetId="505f-e010-7e50-9710" type="selectionEntry"/>
     <entryLink name="Bladeguard Squad" id="1284-028f-2bb4-b24e" hidden="false" import="true" targetId="42c8-98b6-cd45-d8de" type="selectionEntry"/>
+    <entryLink name="Eradicator Squad" id="01a7-44d4-fbdb-dffe" hidden="false" import="true" targetId="c7c0-de1e-659b-9d66" type="selectionEntry"/>
   </entryLinks>
   <forceEntries>
     <forceEntry name="Dark Angels" id="3fb4-3a79-14df-1292" hidden="false">
@@ -6060,6 +6061,74 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
               <infoLinks>
                 <infoLink name="Bolt Pistol" id="695a-6f62-99a3-35bd" hidden="false" targetId="3741-3592-b694-79b4" type="profile"/>
                 <infoLink name="Storm Shield" id="c656-b12c-d977-ba40" hidden="false" targetId="8743-1b1c-e5ba-ddfe" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Eradicator Squad" id="c7c0-de1e-659b-9d66" collective="false" hidden="false" import="true" page="67" publicationId="4590-6ba9-5482-a1fa" type="unit">
+      <categoryLinks>
+        <categoryLink name="Dark Angels" id="9699-b948-99ea-36ab" hidden="false" primary="false" targetId="65bb-c554-1585-91d9"/>
+        <categoryLink name="Squads" id="a145-c4a5-97f6-24e4" hidden="false" primary="true" targetId="8887-ca93-cfef-dc21"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Space Marine Gravis Sergeant" id="f094-63bc-af9d-658e" hidden="false" import="true" targetId="293a-19e8-6213-e638" type="selectionEntry">
+          <constraints>
+            <constraint id="b987-913f-a625-8032" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="10ad-1029-8f0f-b24d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <modifiers>
+        <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
+          <conditions>
+            <condition childId="bb80-dc7e-117d-28d5" field="forces" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <selectionEntries>
+        <selectionEntry name="Eradicator Marines" id="1c8d-865a-3890-c0ce" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="864c-8b48-013d-d8db" field="selections" scope="parent" shared="true" type="min" value="3"/>
+            <constraint id="6dec-ff7b-0897-2855" field="selections" scope="parent" shared="true" type="max" value="6"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="50"/>
+          </costs>
+          <entryLinks>
+            <entryLink name="Gravis Armour" id="534f-734c-4afb-ecd6" hidden="false" import="true" targetId="1019-8b8e-3997-8b2a" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Armour" id="6229-53a6-3627-56e8" hidden="false">
+          <constraints>
+            <constraint id="65e1-133a-896b-aa8e" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="3a68-2d94-e4db-479e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Gravis Armour" id="5dd4-9ac0-5c7d-170f" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="dae3-2938-75a5-26f1" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Heavy Bolter" id="3a78-e48d-1743-0844" hidden="false" targetId="7f12-4059-81d0-0358" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Weapon Upgrades" id="3619-a187-8952-3c0d" hidden="false">
+          <selectionEntries>
+            <selectionEntry name="Replace Heavy Bolter with Multi-Melta" id="4916-ff20-e4b6-18d8" hidden="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="points" value="50"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Multi-Melta" id="e1b4-3514-256d-4df7" hidden="false" targetId="3be0-5423-a818-9fc0" type="profile"/>
               </infoLinks>
             </selectionEntry>
           </selectionEntries>
