@@ -40,6 +40,7 @@
     <entryLink name="Space Marine Combat Squad" id="594f-ae16-11d1-841b" collective="false" hidden="false" import="true" targetId="e7a4-e33e-efca-5a63" type="selectionEntry"/>
     <entryLink name="Aggressor Squad" id="8792-72b4-c23d-ab75" hidden="false" import="true" targetId="783b-bb5e-f9da-674e" type="selectionEntry"/>
     <entryLink name="Bladeguard Squad" id="2a95-124d-0277-da7c" hidden="false" import="true" targetId="01ea-41f8-3f28-a288" type="selectionEntry"/>
+    <entryLink name="Eradicator Squad" id="490d-14f4-0275-0816" hidden="false" import="true" targetId="6c7d-1707-d707-e574" type="selectionEntry"/>
   </entryLinks>
   <forceEntries>
     <forceEntry name="Blood Angels" id="7d80-a1b2-3878-8ea8" hidden="false">
