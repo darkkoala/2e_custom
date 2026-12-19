@@ -234,12 +234,12 @@ Instead of rolling D3 for the deviation of the jump, roll an Artillery dice inst
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditions>
-            <condition childId="1d87-263f-81fb-fe09" childName="Transport (Boars only for Snakebites! Paint em proper)" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="1d87-263f-81fb-fe09" childName="Transport (Boars only for Snakebites! Paint em proper)" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="1d87-263f-81fb-fe09" childName="Transport (Boars only for Snakebites! Paint em proper)" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="1d87-263f-81fb-fe09" childName="Transport (Boars only for Snakebites! Paint em proper)" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -330,12 +330,12 @@ Instead of rolling D3 for the deviation of the jump, roll an Artillery dice inst
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditions>
-            <condition childId="81fa-0278-da33-2ee3" childName="Transport (Boars only for Snakebites! Paint em proper)" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="81fa-0278-da33-2ee3" childName="Transport (Boars only for Snakebites! Paint em proper)" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="81fa-0278-da33-2ee3" childName="Transport (Boars only for Snakebites! Paint em proper)" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="81fa-0278-da33-2ee3" childName="Transport (Boars only for Snakebites! Paint em proper)" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
