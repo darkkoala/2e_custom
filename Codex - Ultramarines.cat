@@ -5822,7 +5822,7 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
         <categoryLink name="Ultramarines" id="be7d-aac8-4069-5077" hidden="false" primary="false" targetId="6186-0c50-3540-dc37"/>
       </categoryLinks>
       <constraints>
-        <constraint id="1322-2204-4cb2-3898" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="1322-2204-4cb2-3898" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="2"/>
       </constraints>
       <costs>
         <cost name="pts" typeId="points" value="50"/>

@@ -6025,7 +6025,7 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
     <selectionEntry name="Space Marine Lieutenant" id="d13c-92c1-72c2-c622" collective="false" hidden="false" import="true" page="63" publicationId="4590-6ba9-5482-a1fa" type="unit">
       <categoryLinks>
         <categoryLink name="Blood Angels" id="8808-0c13-f208-bfd3" hidden="false" primary="false" targetId="9fec-6f81-5e76-3592"/>
-        <categoryLink name="Squads" id="5a79-a43f-2d65-da6b" hidden="false" primary="true" targetId="ea97-27b5-39c7-4630"/>
+        <categoryLink name="Characters" id="07b2-533f-0c4b-e350" hidden="false" primary="true" targetId="c261-a633-c015-f943"/>
       </categoryLinks>
       <constraints>
         <constraint id="6f8e-2c64-b460-b66e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="2"/>
