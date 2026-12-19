@@ -143,6 +143,28 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">3</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">10</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Terminator Captain" id="2dc3-d17f-62db-35ae" hidden="false" page="63" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -186,6 +208,28 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Chaplain Hero" id="9cea-5838-2fdb-8516" hidden="false" page="64" publicationId="06e5-8e36-e8c8-aec3" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -200,6 +244,28 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">2</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Chaplain Might Hero" id="a219-5475-ffb0-5879" hidden="false" page="64" publicationId="06e5-8e36-e8c8-aec3" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -214,6 +280,28 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">3</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">10</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Chaplain Champion" id="83f2-5241-8821-9221" hidden="false" page="64" publicationId="06e5-8e36-e8c8-aec3" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -228,6 +316,28 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Lexicanium" id="9a8b-2770-af59-0097" hidden="false" page="64" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -242,6 +352,28 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Codicier" id="2f09-7b90-0835-2283" hidden="false" page="64" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -256,6 +388,28 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Epistolary" id="d648-e654-dac5-0145" hidden="false" page="64" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -270,6 +424,28 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">2</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Chief Librarian" id="a507-a873-8651-729e" hidden="false" page="64" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -284,6 +460,28 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">3</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Hood of Hellfire" id="3136-35b4-fcba-5f4e" hidden="false" page="48" publicationId="4590-6ba9-5482-a1fa" typeId="cc8b-49d5-829c-bfaf" typeName="Wargear">
       <characteristics>
@@ -303,6 +501,28 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Techmarine" id="9a85-1f35-89ef-da33" hidden="false" page="65" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -317,6 +537,28 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Veteran Sergeants" id="df15-6524-e608-c3b9" hidden="false" page="65" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -331,6 +573,28 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Space Marine" id="23c0-aa55-825b-534e" hidden="false" page="67" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -345,6 +609,28 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Space Marine Sergeant" id="f22f-ed2a-07c7-3ee1" hidden="false" page="67" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -359,6 +645,28 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Terminator" id="d6e3-d2b8-75de-2f88" hidden="false" page="66" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -387,6 +695,28 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
+          <conditions>
+            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
+          <conditions>
+            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Scout Sergeant" id="3032-db82-7bf8-d2db" hidden="false" page="67" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -740,6 +1070,20 @@ Turret</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">10</characteristic>
       </characteristics>
     </profile>
+    <profile name="Space Marine Attack Biker" id="321d-3e47-1545-a207" hidden="false" page="67" publicationId="4590-6ba9-5482-a1fa" typeId="219f-0faa-a2d8-f766" typeName="Unit">
+      <characteristics>
+        <characteristic name="Unit Type" typeId="49de-956f-8797-7436">Space Marines</characteristic>
+        <characteristic name="M" typeId="4934-7872-3dd7-a8b6">12</characteristic>
+        <characteristic name="WS" typeId="dc18-b600-96a9-a4a3">4</characteristic>
+        <characteristic name="BS" typeId="f859-88a3-fdd3-b298">4</characteristic>
+        <characteristic name="S" typeId="5916-04ef-0fd1-6557">4</characteristic>
+        <characteristic name="T" typeId="2e7d-2383-f92f-16f9">5</characteristic>
+        <characteristic name="W" typeId="ce31-f767-c572-72cc">2</characteristic>
+        <characteristic name="I" typeId="a9b1-bae9-25d0-fdbf">4</characteristic>
+        <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
+        <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">8</characteristic>
+      </characteristics>
+    </profile>
   </sharedProfiles>
   <sharedRules>
     <rule name="Space Marine Captain" id="a062-3411-7dbb-6498" hidden="false" page="63" publicationId="4590-6ba9-5482-a1fa">
@@ -1058,12 +1402,7 @@ Have Frenzy (see Warhammer Rulebook Pg. 67), but cannot take a restraining test 
             <constraint id="73be-293c-accb-0c42" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
         </entryLink>
-        <entryLink name="Vehicle Wargear Cards" id="5cbc-bf7e-7729-532f" collective="false" hidden="false" import="true" targetId="ce49-153f-9d61-e31a" type="selectionEntryGroup"/>
       </entryLinks>
-      <infoLinks>
-        <infoLink name="Space Marine Bike Damage Table" id="46a1-9964-8507-f1e8" hidden="false" targetId="94d9-fb22-095a-edae" type="rule"/>
-        <infoLink name="Space Marine Bike" id="cafb-2a7b-f240-9df0" hidden="false" targetId="1c64-2eb5-83c1-06f7" type="profile"/>
-      </infoLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="true">
           <conditionGroups>
