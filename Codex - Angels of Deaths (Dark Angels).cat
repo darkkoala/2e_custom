@@ -43,6 +43,7 @@
         <categoryLink name="Squads" id="4c52-34d5-a520-0a74" hidden="false" primary="true" targetId="8887-ca93-cfef-dc21"/>
       </categoryLinks>
     </entryLink>
+    <entryLink name="Aggressor Squad" id="f087-58e1-8be4-42f6" hidden="false" import="true" targetId="505f-e010-7e50-9710" type="selectionEntry"/>
   </entryLinks>
   <forceEntries>
     <forceEntry name="Dark Angels" id="3fb4-3a79-14df-1292" hidden="false">
@@ -5786,7 +5787,7 @@ If the Lieutenant is taken as the army commander then any Space Marine units wit
       <modifiers>
         <modifier field="category" type="set-primary" value="6741-c4c6-274e-36cf">
           <conditions>
-            <condition childId="bb80-dc7e-117d-28d5" field="forces" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="instanceOf" value="1"/>
+            <condition childId="677f-eada-74e8-bd56" childName="Dark Angels - Ally List" field="forces" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="instanceOf" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
