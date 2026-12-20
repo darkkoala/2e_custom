@@ -345,6 +345,18 @@ The model is protected by a Daemonic Aura (4+ unmodified save).</description>
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">2</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="776f-3853-14b1-3eb2" childName="Chaos Space Marine Bike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="12">
+          <conditions>
+            <condition childId="776f-3853-14b1-3eb2" childName="Chaos Space Marine Bike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Exalted Champion" id="6cbf-68f7-4df3-82a3" hidden="false" page="28" publicationId="02e1-3f69-7ae7-f5c5" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -359,6 +371,18 @@ The model is protected by a Daemonic Aura (4+ unmodified save).</description>
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">3</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">10</characteristic>
       </characteristics>
+      <modifiers>
+        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
+          <conditions>
+            <condition childId="776f-3853-14b1-3eb2" childName="Chaos Space Marine Bike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="12">
+          <conditions>
+            <condition childId="776f-3853-14b1-3eb2" childName="Chaos Space Marine Bike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </profile>
     <profile name="Veteran Chaos Marine" id="ac2a-6c12-45f8-3408" hidden="false" page="28" publicationId="02e1-3f69-7ae7-f5c5" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
