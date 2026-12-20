@@ -351,7 +351,7 @@ The model is protected by a Daemonic Aura (4+ unmodified save).</description>
             <condition childId="776f-3853-14b1-3eb2" childName="Chaos Space Marine Bike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
-        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="12">
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
             <condition childId="776f-3853-14b1-3eb2" childName="Chaos Space Marine Bike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
@@ -377,7 +377,7 @@ The model is protected by a Daemonic Aura (4+ unmodified save).</description>
             <condition childId="776f-3853-14b1-3eb2" childName="Chaos Space Marine Bike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
-        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="12">
+        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
             <condition childId="776f-3853-14b1-3eb2" childName="Chaos Space Marine Bike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
