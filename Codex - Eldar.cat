@@ -3122,6 +3122,9 @@ When Skimmer Cavalry moves, the count as moving as a skimmer at slow speed. They
               </constraints>
             </entryLink>
           </entryLinks>
+          <infoLinks>
+            <infoLink name="Eldar Pirate" id="4b6c-cd16-665c-4a50" hidden="false" targetId="2742-1526-72f7-b1fd" type="profile"/>
+          </infoLinks>
         </selectionEntry>
         <selectionEntry name=" Mount on Jetbikes" id="ef00-6935-305e-fd5c" collective="false" hidden="false" import="true" type="upgrade">
           <categoryLinks>
