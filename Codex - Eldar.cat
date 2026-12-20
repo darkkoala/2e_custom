@@ -3187,12 +3187,7 @@ When Skimmer Cavalry moves, the count as moving as a skimmer at slow speed. They
                 </modifier>
               </modifiers>
             </entryLink>
-            <entryLink name="Vehicle Wargear Cards" id="a5b1-b6a7-3f3c-df09" collective="false" hidden="false" import="true" targetId="571e-75d5-7836-487d" type="selectionEntryGroup"/>
           </entryLinks>
-          <infoLinks>
-            <infoLink name="Eldar Jetbike" id="7692-af9c-3d06-065e" hidden="false" targetId="d64a-86b5-40fa-080a" type="profile"/>
-            <infoLink name="Eldar Jetibke Damage Table" id="726f-92a0-e5ad-d614" hidden="false" targetId="9daa-fcbb-5d9e-d47d" type="rule"/>
-          </infoLinks>
           <modifiers>
             <modifier field="points" type="increment" value="20">
               <repeats>
