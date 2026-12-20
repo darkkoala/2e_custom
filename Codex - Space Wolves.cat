@@ -109,22 +109,12 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditions>
-            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+            <condition childId="e769-56ac-6fcc-7d7a" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
-          <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
-          <conditions>
-            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+            <condition childId="e769-56ac-6fcc-7d7a" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -179,16 +169,6 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
-          <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
-          <conditions>
             <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
@@ -210,22 +190,12 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditions>
-            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+            <condition childId="59d6-95e8-c92f-4613" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
-          <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
-          <conditions>
-            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+            <condition childId="59d6-95e8-c92f-4613" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -246,22 +216,12 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditions>
-            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+            <condition childId="e6f0-e983-970b-d838" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
-          <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
-          <conditions>
-            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+            <condition childId="e6f0-e983-970b-d838" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -282,22 +242,12 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditions>
-            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+            <condition childId="e6f0-e983-970b-d838" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
-          <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
-          <conditions>
-            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+            <condition childId="e6f0-e983-970b-d838" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -318,22 +268,12 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditions>
-            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+            <condition childId="e6f0-e983-970b-d838" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
-          <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
-          <conditions>
-            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+            <condition childId="e6f0-e983-970b-d838" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -354,22 +294,12 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditions>
-            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+            <condition childId="e6f0-e983-970b-d838" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
-          <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
-          <conditions>
-            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+            <condition childId="e6f0-e983-970b-d838" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -405,16 +335,6 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
-          <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
-          <conditions>
             <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
@@ -436,22 +356,12 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditions>
-            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+            <condition childId="1486-4899-8696-b190" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
-          <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
-          <conditions>
-            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+            <condition childId="1486-4899-8696-b190" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -472,22 +382,12 @@ and  courage  in  the face of death. Once broken, a Space Marine squad may rally
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditions>
-            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+            <condition childId="4e38-f9a4-345e-f0da" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
-          <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
-          <conditions>
-            <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
+            <condition childId="4e38-f9a4-345e-f0da" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -988,16 +888,6 @@ Turret</characteristic>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditions>
             <condition childId="1b22-fc76-8ed0-5765" childName="Space Marine Bike" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
-          <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildForces="false" includeChildSelections="true" scope="parent" shared="true" traverseAssociationGroup="false" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="ce31-f767-c572-72cc" type="increment" value="1">
-          <conditions>
-            <condition childId="9d03-d245-8290-b2fc" childName="Gravis Armour" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
