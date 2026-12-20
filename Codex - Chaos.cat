@@ -308,12 +308,12 @@ The model is protected by a Daemonic Aura (4+ unmodified save).</description>
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditions>
-            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="574e-b4ff-825b-0aff" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="574e-b4ff-825b-0aff" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -331,18 +331,6 @@ The model is protected by a Daemonic Aura (4+ unmodified save).</description>
         <characteristic name="A" typeId="e39a-b0ee-e6d1-e661">1</characteristic>
         <characteristic name="LD" typeId="c751-ec1f-edb8-fd83">9</characteristic>
       </characteristics>
-      <modifiers>
-        <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
-          <conditions>
-            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
-          <conditions>
-            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </profile>
     <profile name="Mighty Champion" id="7376-724e-3731-751d" hidden="false" page="28" publicationId="02e1-3f69-7ae7-f5c5" typeId="219f-0faa-a2d8-f766" typeName="Unit">
       <characteristics>
@@ -402,12 +390,12 @@ The model is protected by a Daemonic Aura (4+ unmodified save).</description>
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditions>
-            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="8b46-2404-66bb-80f2" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="8b46-2404-66bb-80f2" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -428,12 +416,12 @@ The model is protected by a Daemonic Aura (4+ unmodified save).</description>
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditions>
-            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="8b46-2404-66bb-80f2" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="8b46-2404-66bb-80f2" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -454,12 +442,12 @@ The model is protected by a Daemonic Aura (4+ unmodified save).</description>
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditions>
-            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="8b46-2404-66bb-80f2" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="8b46-2404-66bb-80f2" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -480,12 +468,12 @@ The model is protected by a Daemonic Aura (4+ unmodified save).</description>
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditions>
-            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="8b46-2404-66bb-80f2" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="8b46-2404-66bb-80f2" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -1050,12 +1038,12 @@ Allows the Bloodletter to Parry</characteristic>
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditions>
-            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="9892-bf9e-d364-7e72" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="9892-bf9e-d364-7e72" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -1091,12 +1079,12 @@ Allows the Bloodletter to Parry</characteristic>
       <modifiers>
         <modifier field="4934-7872-3dd7-a8b6" type="set" value="12">
           <conditions>
-            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="ad18-757a-bbd6-bd80" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2e7d-2383-f92f-16f9" type="increment" value="1">
           <conditions>
-            <condition childId="b6ef-5aa8-e87e-9422" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
+            <condition childId="ad18-757a-bbd6-bd80" childName="Chaos Space Marine Bike" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
